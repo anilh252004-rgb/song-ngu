@@ -1,5 +1,7 @@
 # Song Ngữ – web học tiếng Anh B1 + tiếng Trung sơ cấp
 
+**Học online:** https://anilh252004-rgb.github.io/song-ngu/ (dùng được trên điện thoại, máy tính bảng, máy tính).
+
 Web tĩnh (HTML/CSS/JS thuần, không cần cài đặt). Mở `index.html` bằng **Microsoft Edge** hoặc Chrome là học được ngay.
 Edge có sẵn giọng đọc tiếng Trung tự nhiên (Xiaoxiao), nên ưu tiên dùng Edge.
 
