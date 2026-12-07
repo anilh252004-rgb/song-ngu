@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5b5bd6">
+<title>Song Ngữ – Học Anh & Trung</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%234f7cff'/><stop offset='1' stop-color='%23f0506e'/></linearGradient></defs><rect width='100' height='100' rx='26' fill='url(%23g)'/><text x='50' y='69' font-size='54' text-anchor='middle' fill='white' font-family='Microsoft YaHei'>学</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<script>
+  // Áp dụng giao diện sáng/tối trước khi vẽ trang để không bị nháy màn hình
+  (function () {
+    var t = "auto";
+    try { t = (JSON.parse(localStorage.getItem("songngu.v1")) || {}).settings.theme || "auto"; } catch (e) {}
+    var dark = t === "dark" || (t === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+  })();
+</script>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo"><span>A</span><span>学</span></div>
+      <div><b>Song Ngữ</b><small>Anh B1 · Trung sơ cấp</small></div>
+    </div>
+    <nav class="nav" id="nav">
+      <a href="#/home" data-r="home"><span class="ico">🏠</span><span>Tổng quan</span></a>
+      <a href="#/study" data-r="study"><span class="ico">🃏</span><span>Thẻ từ</span><span class="badge" id="due-badge" hidden></span></a>
+      <a href="#/read" data-r="read"><span class="ico">📖</span><span>Đọc song ngữ</span></a>
+      <a href="#/write" data-r="write"><span class="ico">✍️</span><span>Tập viết chữ Hán</span></a>
+      <a href="#/tones" data-r="tones"><span class="ico">🎵</span><span>Thanh điệu</span></a>
+      <a href="#/listen" data-r="listen"><span class="ico">🎧</span><span>Luyện nghe</span></a>
+      <a href="#/speak" data-r="speak"><span class="ico">🎙️</span><span>Luyện nói</span></a>
+      <a href="#/phrases" data-r="phrases"><span class="ico">💼</span><span>Mẫu câu</span></a>
+      <a href="#/notebook" data-r="notebook"><span class="ico">⭐</span><span>Sổ tay</span></a>
+      <a href="#/settings" data-r="settings"><span class="ico">⚙️</span><span>Cài đặt</span></a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="theme-seg" id="theme-seg" role="group" aria-label="Giao diện">
+        <button data-t="light" title="Sáng">☀️</button><button data-t="dark" title="Tối">🌙</button><button data-t="auto" title="Theo máy">💻</button>
+      </div>
+      <p>Tiến độ lưu trên trình duyệt này. Nhớ <a href="#/settings">sao lưu</a> định kỳ.</p>
+    </div>
+  </aside>
+  <button class="theme-fab" id="theme-fab" title="Đổi sáng / tối">🌙</button>
+  <main class="main" id="view"></main>
+</div>
+<script src="data/data.js"></script>
+<script src="assets/vendor/hanzi-writer.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

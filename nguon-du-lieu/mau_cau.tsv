@@ -1,0 +1,45 @@
+# Mẫu câu 3 thứ tiếng. Cột: chủ đề | tiếng Anh | tiếng Trung | tiếng Việt
+# Pinyin được tạo tự động khi chạy tools\build_data.py
+Chào hỏi	Hello, nice to meet you.	你好，很高兴认识你。	Xin chào, rất vui được gặp bạn.
+Chào hỏi	What's your name?	你叫什么名字？	Bạn tên là gì?
+Chào hỏi	My name is Lan. I'm from Vietnam.	我叫阿兰，我是越南人。	Mình tên là Lan, mình là người Việt Nam.
+Chào hỏi	How are you?	你好吗？	Bạn khỏe không?
+Chào hỏi	I'm fine, thank you. And you?	我很好，谢谢。你呢？	Mình khỏe, cảm ơn. Còn bạn?
+Chào hỏi	See you tomorrow.	明天见。	Hẹn gặp lại ngày mai.
+Chào hỏi	Sorry, I don't understand.	对不起，我不懂。	Xin lỗi, mình không hiểu.
+Chào hỏi	Could you say that again, please?	请再说一遍。	Bạn vui lòng nói lại lần nữa được không?
+Chào hỏi	Please speak more slowly.	请说慢一点。	Làm ơn nói chậm hơn một chút.
+Chào hỏi	Thank you very much.	非常感谢。	Cảm ơn rất nhiều.
+Hằng ngày	How much is this?	这个多少钱？	Cái này bao nhiêu tiền?
+Hằng ngày	It's too expensive. Can it be cheaper?	太贵了，可以便宜一点吗？	Đắt quá, có thể rẻ hơn chút không?
+Hằng ngày	Where is the toilet?	洗手间在哪儿？	Nhà vệ sinh ở đâu?
+Hằng ngày	I'd like a cup of coffee.	我要一杯咖啡。	Mình muốn một cốc cà phê.
+Hằng ngày	What time is it now?	现在几点？	Bây giờ là mấy giờ?
+Hằng ngày	What's the weather like today?	今天天气怎么样？	Hôm nay thời tiết thế nào?
+Hằng ngày	I'm learning Chinese.	我在学习汉语。	Mình đang học tiếng Trung.
+Hằng ngày	I'm busy today.	我今天很忙。	Hôm nay mình bận.
+Phỏng vấn	I graduated in maritime business.	我的专业是海运商务。	Mình tốt nghiệp ngành kinh doanh hàng hải.
+Phỏng vấn	I'm interested in procurement and supply chain.	我对采购和供应链很感兴趣。	Mình quan tâm đến thu mua và chuỗi cung ứng.
+Phỏng vấn	I'm a fast learner and very organised.	我学习能力强，做事有条理。	Mình học nhanh và làm việc có tổ chức.
+Phỏng vấn	I'm looking for an entry-level position.	我在找一个初级职位。	Mình đang tìm một vị trí cho người mới bắt đầu.
+Thu mua	Could you send us your latest quotation?	请把最新的报价发给我们。	Anh/chị có thể gửi cho chúng tôi báo giá mới nhất không?
+Thu mua	What is your minimum order quantity?	你们的起订量是多少？	Số lượng đặt tối thiểu của bên anh là bao nhiêu?
+Thu mua	What is the lead time for this product?	这个产品的交货期是多久？	Thời gian giao hàng của sản phẩm này là bao lâu?
+Thu mua	Can you give us a better price?	价格可以再便宜一点吗？	Bên anh có thể cho giá tốt hơn không?
+Thu mua	If we order more, can we get a discount?	如果我们多订一些，可以打折吗？	Nếu chúng tôi đặt nhiều hơn, có được chiết khấu không?
+Thu mua	Could you send us some samples first?	可以先寄一些样品给我们吗？	Bên anh có thể gửi trước cho chúng tôi một ít hàng mẫu không?
+Thu mua	What are your payment terms?	你们的付款条件是什么？	Điều khoản thanh toán của bên anh là gì?
+Thu mua	We need a 30% deposit before production.	生产前需要付百分之三十的定金。	Cần đặt cọc 30% trước khi sản xuất.
+Thu mua	Please confirm the purchase order.	请确认这个订单。	Vui lòng xác nhận đơn đặt hàng này.
+Thu mua	The quality must meet our specifications.	质量必须符合我们的规格要求。	Chất lượng phải đáp ứng thông số kỹ thuật của chúng tôi.
+Thu mua	We are comparing quotations from three suppliers.	我们正在比较三家供应商的报价。	Chúng tôi đang so sánh báo giá của ba nhà cung cấp.
+Thu mua	Thank you for your quick reply.	谢谢您的快速回复。	Cảm ơn anh/chị đã phản hồi nhanh.
+Logistics	When will the goods be shipped?	这批货什么时候发货？	Khi nào hàng được gửi đi?
+Logistics	Please send me the tracking number.	请把物流单号发给我。	Vui lòng gửi cho tôi mã vận đơn.
+Logistics	The shipment has been delayed.	这批货延误了。	Lô hàng này đã bị chậm.
+Logistics	Some of the goods arrived damaged.	有一些货物到的时候已经损坏了。	Một số hàng đến nơi đã bị hư hỏng.
+Logistics	Please send the bill of lading and the packing list.	请发提单和装箱单。	Vui lòng gửi vận đơn và phiếu đóng gói.
+Logistics	We need the certificate of origin for customs clearance.	清关需要原产地证。	Chúng tôi cần C/O để thông quan.
+Logistics	Is it shipped by sea or by air?	是海运还是空运？	Gửi bằng đường biển hay đường hàng không?
+Logistics	The container will arrive at Ho Chi Minh City port next week.	集装箱下周到达胡志明市港口。	Container sẽ đến cảng TP.HCM vào tuần sau.
+Logistics	Please deliver on time.	请准时交货。	Vui lòng giao hàng đúng hạn.

@@ -1,0 +1,342 @@
+# Từ vựng tiếng Trung. Cột: chữ Hán | pinyin | Hán Việt | nghĩa tiếng Việt | bộ (deck)
+# Thêm từ mới: thêm 1 dòng, các cột cách nhau bằng dấu TAB, rồi chạy tools\build_data.py
+爱	ài	ái	yêu, thích	HSK1
+八	bā	bát	số 8	HSK1
+爸爸	bàba	bá bá	bố, ba	HSK1
+杯子	bēizi	bôi tử	cái cốc, cái ly	HSK1
+北京	Běijīng	Bắc Kinh	Bắc Kinh	HSK1
+本	běn	bản	quyển (lượng từ cho sách, vở)	HSK1
+不	bù	bất	không	HSK1
+不客气	bú kèqi	bất khách khí	đừng khách sáo, không có gì	HSK1
+菜	cài	thái	món ăn; rau	HSK1
+茶	chá	trà	trà	HSK1
+吃	chī	ngật	ăn	HSK1
+出租车	chūzūchē	xuất tô xa	xe taxi	HSK1
+打电话	dǎ diànhuà	đả điện thoại	gọi điện thoại	HSK1
+大	dà	đại	to, lớn	HSK1
+的	de	đích	của (trợ từ sở hữu, kết cấu)	HSK1
+点	diǎn	điểm	giờ (3点 = 3 giờ); gọi (món)	HSK1
+电脑	diànnǎo	điện não	máy tính	HSK1
+电视	diànshì	điện thị	ti vi	HSK1
+电影	diànyǐng	điện ảnh	phim	HSK1
+东西	dōngxi	đông tây	đồ vật, đồ đạc	HSK1
+都	dōu	đô	đều	HSK1
+读	dú	độc	đọc	HSK1
+对不起	duìbuqǐ	đối bất khởi	xin lỗi	HSK1
+多	duō	đa	nhiều	HSK1
+多少	duōshao	đa thiểu	bao nhiêu	HSK1
+儿子	érzi	nhi tử	con trai	HSK1
+二	èr	nhị	số 2	HSK1
+饭馆	fànguǎn	phạn quán	quán ăn, nhà hàng	HSK1
+飞机	fēijī	phi cơ	máy bay	HSK1
+分钟	fēnzhōng	phân chung	phút	HSK1
+高兴	gāoxìng	cao hứng	vui, vui mừng	HSK1
+个	gè	cá	cái, chiếc (lượng từ chung)	HSK1
+工作	gōngzuò	công tác	làm việc; công việc	HSK1
+狗	gǒu	cẩu	con chó	HSK1
+汉语	Hànyǔ	Hán ngữ	tiếng Trung, tiếng Hán	HSK1
+好	hǎo	hảo	tốt, hay, khỏe	HSK1
+喝	hē	hát	uống	HSK1
+和	hé	hòa	và, với	HSK1
+很	hěn	ngận	rất	HSK1
+后面	hòumiàn	hậu diện	phía sau	HSK1
+回	huí	hồi	về, trở về	HSK1
+会	huì	hội	biết (làm gì); sẽ	HSK1
+火车站	huǒchēzhàn	hỏa xa trạm	ga tàu hỏa	HSK1
+几	jǐ	kỉ	mấy (hỏi số lượng nhỏ)	HSK1
+家	jiā	gia	nhà, gia đình	HSK1
+叫	jiào	khiếu	gọi; tên là	HSK1
+今天	jīntiān	kim thiên	hôm nay	HSK1
+九	jiǔ	cửu	số 9	HSK1
+开	kāi	khai	mở; lái (xe)	HSK1
+看	kàn	khán	xem, nhìn	HSK1
+看见	kànjiàn	khán kiến	nhìn thấy	HSK1
+块	kuài	khối	đồng (tiền, khẩu ngữ); miếng	HSK1
+来	lái	lai	đến, tới	HSK1
+老师	lǎoshī	lão sư	giáo viên, thầy cô	HSK1
+了	le	liễu	rồi (trợ từ hoàn thành)	HSK1
+冷	lěng	lãnh	lạnh	HSK1
+里	lǐ	lí	bên trong	HSK1
+零	líng	linh	số 0	HSK1
+六	liù	lục	số 6	HSK1
+妈妈	māma	ma ma	mẹ	HSK1
+吗	ma	ma	không? (trợ từ câu hỏi có/không)	HSK1
+买	mǎi	mãi	mua	HSK1
+猫	māo	miêu	con mèo	HSK1
+没	méi	một	không (có), chưa	HSK1
+没关系	méi guānxi	một quan hệ	không sao, không có gì	HSK1
+米饭	mǐfàn	mễ phạn	cơm	HSK1
+名字	míngzi	danh tự	tên	HSK1
+明天	míngtiān	minh thiên	ngày mai	HSK1
+哪	nǎ	na	nào	HSK1
+那	nà	na	kia, đó	HSK1
+呢	ne	ni	còn…thì sao? (trợ từ)	HSK1
+能	néng	năng	có thể	HSK1
+你	nǐ	nễ	bạn, anh, chị	HSK1
+年	nián	niên	năm	HSK1
+女儿	nǚ'ér	nữ nhi	con gái	HSK1
+朋友	péngyou	bằng hữu	bạn bè	HSK1
+漂亮	piàoliang	phiêu lượng	đẹp, xinh	HSK1
+苹果	píngguǒ	bình quả	quả táo	HSK1
+七	qī	thất	số 7	HSK1
+前面	qiánmiàn	tiền diện	phía trước	HSK1
+钱	qián	tiền	tiền	HSK1
+请	qǐng	thỉnh	mời; xin, làm ơn	HSK1
+去	qù	khứ	đi	HSK1
+热	rè	nhiệt	nóng	HSK1
+人	rén	nhân	người	HSK1
+认识	rènshi	nhận thức	quen biết	HSK1
+日	rì	nhật	ngày; mặt trời	HSK1
+三	sān	tam	số 3	HSK1
+商店	shāngdiàn	thương điếm	cửa hàng	HSK1
+上	shàng	thượng	trên; lên	HSK1
+上午	shàngwǔ	thượng ngọ	buổi sáng	HSK1
+少	shǎo	thiểu	ít	HSK1
+什么	shénme	thập ma	cái gì	HSK1
+十	shí	thập	số 10	HSK1
+时候	shíhou	thời hậu	lúc, khi	HSK1
+是	shì	thị	là	HSK1
+书	shū	thư	sách	HSK1
+谁	shéi	thùy	ai	HSK1
+水	shuǐ	thủy	nước	HSK1
+水果	shuǐguǒ	thủy quả	hoa quả, trái cây	HSK1
+睡觉	shuìjiào	thụy giác	ngủ	HSK1
+说话	shuōhuà	thuyết thoại	nói chuyện	HSK1
+四	sì	tứ	số 4	HSK1
+岁	suì	tuế	tuổi	HSK1
+他	tā	tha	anh ấy, ông ấy	HSK1
+她	tā	tha	cô ấy, bà ấy	HSK1
+太	tài	thái	quá	HSK1
+天气	tiānqì	thiên khí	thời tiết	HSK1
+听	tīng	thính	nghe	HSK1
+同学	tóngxué	đồng học	bạn học	HSK1
+喂	wéi	uy	a lô (nghe điện thoại)	HSK1
+我	wǒ	ngã	tôi, mình	HSK1
+我们	wǒmen	ngã môn	chúng tôi, chúng ta	HSK1
+五	wǔ	ngũ	số 5	HSK1
+喜欢	xǐhuan	hỉ hoan	thích	HSK1
+下	xià	hạ	dưới; xuống	HSK1
+下午	xiàwǔ	hạ ngọ	buổi chiều	HSK1
+下雨	xià yǔ	hạ vũ	mưa	HSK1
+先生	xiānsheng	tiên sinh	ông, ngài; chồng	HSK1
+现在	xiànzài	hiện tại	bây giờ	HSK1
+想	xiǎng	tưởng	muốn; nghĩ; nhớ	HSK1
+小	xiǎo	tiểu	nhỏ, bé	HSK1
+小姐	xiǎojiě	tiểu thư	cô (gọi phụ nữ trẻ)	HSK1
+些	xiē	ta	một vài, những	HSK1
+写	xiě	tả	viết	HSK1
+谢谢	xièxie	tạ tạ	cảm ơn	HSK1
+星期	xīngqī	tinh kỳ	tuần; thứ (星期一 = thứ Hai)	HSK1
+学生	xuésheng	học sinh	học sinh, sinh viên	HSK1
+学习	xuéxí	học tập	học, học tập	HSK1
+学校	xuéxiào	học hiệu	trường học	HSK1
+一	yī	nhất	số 1	HSK1
+衣服	yīfu	y phục	quần áo	HSK1
+医生	yīshēng	y sinh	bác sĩ	HSK1
+医院	yīyuàn	y viện	bệnh viện	HSK1
+椅子	yǐzi	ỷ tử	cái ghế	HSK1
+有	yǒu	hữu	có	HSK1
+月	yuè	nguyệt	tháng; mặt trăng	HSK1
+再见	zàijiàn	tái kiến	tạm biệt	HSK1
+在	zài	tại	ở; đang	HSK1
+怎么	zěnme	chẩm ma	thế nào, sao, làm sao	HSK1
+怎么样	zěnmeyàng	chẩm ma dạng	như thế nào	HSK1
+这	zhè	giá	này, đây	HSK1
+中国	Zhōngguó	Trung Quốc	Trung Quốc	HSK1
+中午	zhōngwǔ	trung ngọ	buổi trưa	HSK1
+住	zhù	trú	ở, sống	HSK1
+桌子	zhuōzi	trác tử	cái bàn	HSK1
+字	zì	tự	chữ	HSK1
+昨天	zuótiān	tạc thiên	hôm qua	HSK1
+坐	zuò	tọa	ngồi; đi (xe, tàu)	HSK1
+做	zuò	tố	làm	HSK1
+吧	ba	ba	nhé, nhỉ, đi (trợ từ đề nghị)	HSK2
+白	bái	bạch	trắng	HSK2
+百	bǎi	bách	trăm	HSK2
+帮助	bāngzhù	bang trợ	giúp đỡ	HSK2
+报纸	bàozhǐ	báo chỉ	báo (giấy)	HSK2
+比	bǐ	tỉ	so với, hơn	HSK2
+便宜	piányi	tiện nghi	rẻ	HSK2
+别	bié	biệt	đừng	HSK2
+唱歌	chàng gē	xướng ca	hát	HSK2
+出	chū	xuất	ra	HSK2
+穿	chuān	xuyên	mặc, đi (giày)	HSK2
+船	chuán	thuyền	tàu thủy, thuyền	HSK2
+次	cì	thứ	lần	HSK2
+从	cóng	tòng	từ (nơi chốn, thời gian)	HSK2
+错	cuò	thác	sai	HSK2
+打篮球	dǎ lánqiú	đả lam cầu	chơi bóng rổ	HSK2
+大家	dàjiā	đại gia	mọi người	HSK2
+但是	dànshì	đãn thị	nhưng	HSK2
+到	dào	đáo	đến	HSK2
+得	de	đắc	(trợ từ nối bổ ngữ: 说得好 = nói giỏi)	HSK2
+弟弟	dìdi	đệ đệ	em trai	HSK2
+第一	dì-yī	đệ nhất	thứ nhất	HSK2
+懂	dǒng	đổng	hiểu	HSK2
+房间	fángjiān	phòng gian	căn phòng	HSK2
+非常	fēicháng	phi thường	vô cùng, rất	HSK2
+服务员	fúwùyuán	phục vụ viên	nhân viên phục vụ	HSK2
+高	gāo	cao	cao	HSK2
+告诉	gàosu	cáo tố	nói cho biết, bảo	HSK2
+哥哥	gēge	ca ca	anh trai	HSK2
+给	gěi	cấp	cho, đưa	HSK2
+公共汽车	gōnggòng qìchē	công cộng khí xa	xe buýt	HSK2
+公斤	gōngjīn	công cân	ki-lô-gam	HSK2
+公司	gōngsī	công ty	công ty	HSK2
+贵	guì	quý	đắt	HSK2
+还	hái	hoàn	còn, vẫn	HSK2
+孩子	háizi	hài tử	đứa trẻ, con	HSK2
+好吃	hǎochī	hảo ngật	ngon	HSK2
+号	hào	hiệu	số; ngày (trong tháng)	HSK2
+黑	hēi	hắc	đen	HSK2
+红	hóng	hồng	đỏ	HSK2
+欢迎	huānyíng	hoan nghênh	chào mừng	HSK2
+回答	huídá	hồi đáp	trả lời	HSK2
+机场	jīchǎng	cơ trường	sân bay	HSK2
+鸡蛋	jīdàn	kê đản	trứng gà	HSK2
+件	jiàn	kiện	chiếc, việc (lượng từ áo, sự việc)	HSK2
+教室	jiàoshì	giáo thất	phòng học	HSK2
+介绍	jièshào	giới thiệu	giới thiệu	HSK2
+姐姐	jiějie	tỉ tỉ	chị gái	HSK2
+近	jìn	cận	gần	HSK2
+进	jìn	tiến	vào	HSK2
+就	jiù	tựu	thì, liền, ngay	HSK2
+觉得	juéde	giác đắc	cảm thấy	HSK2
+咖啡	kāfēi	già phê	cà phê	HSK2
+开始	kāishǐ	khai thủy	bắt đầu	HSK2
+考试	kǎoshì	khảo thí	thi, kỳ thi	HSK2
+可能	kěnéng	khả năng	có lẽ, có thể	HSK2
+可以	kěyǐ	khả dĩ	có thể, được	HSK2
+课	kè	khóa	bài học, tiết học	HSK2
+快	kuài	khoái	nhanh	HSK2
+快乐	kuàilè	khoái lạc	vui vẻ	HSK2
+累	lèi	lụy	mệt	HSK2
+离	lí	ly	cách (bao xa)	HSK2
+两	liǎng	lưỡng	hai (đi với lượng từ)	HSK2
+路	lù	lộ	con đường	HSK2
+旅游	lǚyóu	lữ du	du lịch	HSK2
+卖	mài	mại	bán	HSK2
+慢	màn	mạn	chậm	HSK2
+忙	máng	mang	bận	HSK2
+每	měi	mỗi	mỗi	HSK2
+妹妹	mèimei	muội muội	em gái	HSK2
+门	mén	môn	cửa	HSK2
+男人	nánrén	nam nhân	đàn ông	HSK2
+您	nín	nâm	ngài, ông, bà (kính trọng)	HSK2
+牛奶	niúnǎi	ngưu nãi	sữa bò	HSK2
+女人	nǚrén	nữ nhân	phụ nữ	HSK2
+旁边	pángbiān	bàng biên	bên cạnh	HSK2
+跑步	pǎobù	bào bộ	chạy bộ	HSK2
+票	piào	phiếu	vé	HSK2
+妻子	qīzi	thê tử	vợ	HSK2
+起床	qǐchuáng	khởi sàng	thức dậy	HSK2
+千	qiān	thiên	nghìn	HSK2
+晴	qíng	tình	(trời) nắng, quang	HSK2
+去年	qùnián	khứ niên	năm ngoái	HSK2
+让	ràng	nhượng	để, bảo, khiến	HSK2
+上班	shàngbān	thượng ban	đi làm	HSK2
+身体	shēntǐ	thân thể	cơ thể, sức khỏe	HSK2
+生病	shēngbìng	sinh bệnh	bị ốm	HSK2
+生日	shēngrì	sinh nhật	sinh nhật	HSK2
+时间	shíjiān	thời gian	thời gian	HSK2
+事情	shìqing	sự tình	sự việc, chuyện	HSK2
+手表	shǒubiǎo	thủ biểu	đồng hồ đeo tay	HSK2
+手机	shǒujī	thủ cơ	điện thoại di động	HSK2
+送	sòng	tống	tặng; tiễn; giao (hàng)	HSK2
+所以	suǒyǐ	sở dĩ	cho nên, vì vậy	HSK2
+它	tā	tha	nó (đồ vật, con vật)	HSK2
+踢足球	tī zúqiú	thích túc cầu	đá bóng	HSK2
+题	tí	đề	đề bài, câu hỏi	HSK2
+跳舞	tiàowǔ	khiêu vũ	nhảy, khiêu vũ	HSK2
+外	wài	ngoại	ngoài	HSK2
+完	wán	hoàn	xong, hết	HSK2
+玩	wán	ngoạn	chơi	HSK2
+晚上	wǎnshang	vãn thượng	buổi tối	HSK2
+往	wǎng	vãng	về phía, hướng tới	HSK2
+为什么	wèishénme	vị thập ma	tại sao	HSK2
+问	wèn	vấn	hỏi	HSK2
+问题	wèntí	vấn đề	câu hỏi; vấn đề	HSK2
+希望	xīwàng	hy vọng	hy vọng	HSK2
+洗	xǐ	tẩy	rửa, giặt	HSK2
+西瓜	xīguā	tây qua	dưa hấu	HSK2
+向	xiàng	hướng	về phía, hướng về	HSK2
+小时	xiǎoshí	tiểu thời	giờ, tiếng đồng hồ	HSK2
+笑	xiào	tiếu	cười	HSK2
+新	xīn	tân	mới	HSK2
+姓	xìng	tính	họ (là)	HSK2
+休息	xiūxi	hưu tức	nghỉ ngơi	HSK2
+雪	xuě	tuyết	tuyết	HSK2
+颜色	yánsè	nhan sắc	màu sắc	HSK2
+眼睛	yǎnjing	nhãn tình	mắt	HSK2
+羊肉	yángròu	dương nhục	thịt cừu	HSK2
+药	yào	dược	thuốc	HSK2
+要	yào	yếu	muốn; cần; sắp	HSK2
+也	yě	dã	cũng	HSK2
+一下	yíxià	nhất hạ	một chút, thử (làm gì)	HSK2
+一起	yìqǐ	nhất khởi	cùng nhau	HSK2
+已经	yǐjīng	dĩ kinh	đã	HSK2
+意思	yìsi	ý tư	ý nghĩa, ý	HSK2
+因为	yīnwèi	nhân vị	bởi vì	HSK2
+阴	yīn	âm	(trời) âm u	HSK2
+游泳	yóuyǒng	du vịnh	bơi	HSK2
+右边	yòubian	hữu biên	bên phải	HSK2
+鱼	yú	ngư	cá	HSK2
+元	yuán	nguyên	đồng (đơn vị tiền tệ)	HSK2
+远	yuǎn	viễn	xa	HSK2
+运动	yùndòng	vận động	thể thao, vận động	HSK2
+再	zài	tái	lại, nữa	HSK2
+早上	zǎoshang	tảo thượng	buổi sáng (sớm)	HSK2
+张	zhāng	trương	tờ, tấm (lượng từ vật phẳng)	HSK2
+长	cháng	trường	dài	HSK2
+丈夫	zhàngfu	trượng phu	chồng	HSK2
+找	zhǎo	trảo	tìm	HSK2
+着	zhe	trước	đang (trợ từ trạng thái)	HSK2
+真	zhēn	chân	thật, thật là	HSK2
+正在	zhèngzài	chính tại	đang (làm gì)	HSK2
+知道	zhīdào	tri đạo	biết	HSK2
+准备	zhǔnbèi	chuẩn bị	chuẩn bị	HSK2
+自行车	zìxíngchē	tự hành xa	xe đạp	HSK2
+走	zǒu	tẩu	đi (bộ); rời đi	HSK2
+最	zuì	tối	nhất	HSK2
+左边	zuǒbian	tả biên	bên trái	HSK2
+采购	cǎigòu	thái cấu	thu mua (procurement)	Thu mua
+供应商	gōngyìngshāng	cung ứng thương	nhà cung cấp (supplier)	Thu mua
+价格	jiàgé	giá cách	giá cả (price)	Thu mua
+报价	bàojià	báo giá	báo giá (quotation)	Thu mua
+询价	xúnjià	tuân giá	hỏi giá (RFQ)	Thu mua
+订单	dìngdān	đính đơn	đơn đặt hàng (PO)	Thu mua
+样品	yàngpǐn	dạng phẩm	hàng mẫu (sample)	Thu mua
+数量	shùliàng	số lượng	số lượng (quantity)	Thu mua
+质量	zhìliàng	chất lượng	chất lượng (quality)	Thu mua
+规格	guīgé	quy cách	quy cách, thông số (specification)	Thu mua
+产品	chǎnpǐn	sản phẩm	sản phẩm (product)	Thu mua
+工厂	gōngchǎng	công xưởng	nhà máy (factory)	Thu mua
+合同	hétong	hợp đồng	hợp đồng (contract)	Thu mua
+谈判	tánpàn	đàm phán	đàm phán (negotiation)	Thu mua
+折扣	zhékòu	chiết khấu	chiết khấu, giảm giá (discount)	Thu mua
+付款	fùkuǎn	phó khoản	thanh toán (payment)	Thu mua
+定金	dìngjīn	định kim	tiền đặt cọc (deposit)	Thu mua
+发票	fāpiào	phát phiếu	hóa đơn (invoice)	Thu mua
+起订量	qǐdìngliàng	khởi đính lượng	số lượng đặt tối thiểu (MOQ)	Thu mua
+交货期	jiāohuòqī	giao hóa kỳ	thời gian giao hàng (lead time)	Thu mua
+交货	jiāohuò	giao hóa	giao hàng (delivery)	Logistics
+发货	fāhuò	phát hóa	gửi hàng, xuất hàng (ship)	Logistics
+物流	wùliú	vật lưu	logistics, vận chuyển	Logistics
+运输	yùnshū	vận thâu	vận tải (transport)	Logistics
+运费	yùnfèi	vận phí	cước vận chuyển (freight)	Logistics
+海运	hǎiyùn	hải vận	vận tải biển (sea freight)	Logistics
+空运	kōngyùn	không vận	vận tải hàng không (air freight)	Logistics
+集装箱	jízhuāngxiāng	tập trang tương	container	Logistics
+港口	gǎngkǒu	cảng khẩu	cảng (port)	Logistics
+船期	chuánqī	thuyền kỳ	lịch tàu (sailing schedule)	Logistics
+提单	tídān	đề đơn	vận đơn (Bill of Lading)	Logistics
+装箱单	zhuāngxiāngdān	trang tương đơn	phiếu đóng gói (packing list)	Logistics
+原产地证	yuánchǎndìzhèng	nguyên sản địa chứng	giấy chứng nhận xuất xứ (C/O)	Logistics
+海关	hǎiguān	hải quan	hải quan (customs)	Logistics
+关税	guānshuì	quan thuế	thuế quan (tariff, duty)	Logistics
+保险	bǎoxiǎn	bảo hiểm	bảo hiểm (insurance)	Logistics
+仓库	cāngkù	thương khố	kho hàng (warehouse)	Logistics
+库存	kùcún	khố tồn	tồn kho (inventory)	Logistics
+包装	bāozhuāng	bao trang	đóng gói, bao bì (packaging)	Logistics
+退货	tuìhuò	thoái hóa	trả hàng (return goods)	Logistics
+准时	zhǔnshí	chuẩn thời	đúng giờ (on time)	Logistics

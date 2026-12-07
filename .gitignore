@@ -1,0 +1,5 @@
+# Dữ liệu gốc tải về (~20 MB) – tải lại bằng tools\tai_du_lieu.ps1
+tools/raw/
+.claude/
+__pycache__/
+*.pyc
