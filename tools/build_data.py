@@ -318,6 +318,51 @@ print("  Cấp độ CEFR-J:", dict(lv_count))
 # ---------------------------------------------------------------- phrases
 phrases = [{"topic": t, "en": en, "zh": segment(zh), "vi": vi} for t, en, zh, vi in ph_rows]
 
+# ---------------------------------------------------------------- Hán Việt từng chữ + ghi chú
+hv_chars = defaultdict(list)  # chữ -> [[âm, nghĩa], ...]
+for c, am, nghia in read_tsv(SRC / "han_viet_chu.tsv", 3):
+    if [am, nghia] not in hv_chars[c]:
+        hv_chars[c].append([am, nghia])
+hv_notes = {w: [kind, note] for w, kind, note in read_tsv(SRC / "ghi_chu_han_viet.tsv", 3)}
+
+
+def norm_vi(s):
+    return " " + re.sub(r"[^\w ]", " ", s.lower()) + " "
+
+
+def hv_kind(word, hv, vi):
+    """same = âm Hán Việt trùng nghĩa tiếng Việt; bay/luuy = có ghi chú; ghep = ghép nghĩa từng chữ."""
+    if word in hv_notes:
+        return hv_notes[word]
+    if hv and len(word) > 1 and (" " + hv.lower() + " ") in norm_vi(vi):
+        return ["same", ""]
+    return ["ghep", ""]
+
+
+for v in zh_vocab:
+    v["hvk"] = hv_kind(v["w"], v["hv"], v["vi"])
+
+# ---------------------------------------------------------------- từ vựng hình ảnh
+pictures = []
+for emo, en, zh, py, hv, vi, topic in read_tsv(SRC / "tu_hinh_anh.tsv", 7):
+    pron = " ".join(ipa.get(t.lower(), "") for t in en.split()).strip()
+    pictures.append({"e": emo, "en": en, "ipa": pron, "zh": zh.replace(" ", ""), "py": py, "hv": hv, "vi": vi,
+                     "topic": topic, "hvk": hv_kind(zh.replace(" ", ""), hv, vi)})
+print(f"Từ hình ảnh: {len(pictures)}")
+
+# kiểm tra chữ thiếu nghĩa Hán Việt
+need = {}
+for w, hv in [(v["w"], v["hv"]) for v in zh_vocab] + [(p["zh"], p["hv"]) for p in pictures]:
+    hvs = hv.split()
+    if len(hvs) != len(w):
+        print("  ! số âm Hán Việt không khớp số chữ:", w, hv)
+        continue
+    for c, h in zip(w, hvs):
+        if not any(a == h.lower() for a, _ in hv_chars.get(c, [])):
+            need[c] = h
+if need:
+    print("  ! Chữ thiếu nghĩa trong han_viet_chu.tsv:", " ".join(f"{c}({h})" for c, h in need.items()))
+
 # ---------------------------------------------------------------- từ điển tra nhanh
 used = set()
 for coll in (reading, phrases):
@@ -326,18 +371,24 @@ for coll in (reading, phrases):
 for v in zh_vocab:
     for x in v["ex"]:
         used.update(w for w, py in x["zh"] if py)
+pic_map = {p["zh"]: p for p in pictures}
+used.update(pic_map)
 dic = {}
 for w in used:
     if w in myzh:
         m = myzh[w]
         dic[w] = [m["py"], m["vi"], m["hv"]]
+    elif w in pic_map:
+        p = pic_map[w]
+        dic[w] = [p["py"], p["vi"], p["hv"]]
     else:
         e = best_entry(w)
-        hv = " ".join(myzh[c]["hv"] for c in w if c in myzh) if all(c in myzh for c in w) else ""
+        hv = " ".join(hv_chars[c][0][0] for c in w) if all(c in hv_chars for c in w) else ""
         dic[w] = [py_for(w), "; ".join(e[1][:2])[:70] if e else "", hv]
 
 data = {
     "zhVocab": zh_vocab, "enVocab": en_vocab, "reading": reading, "phrases": phrases, "dict": dic,
+    "hvChars": hv_chars, "hvNotes": hv_notes, "pictures": pictures,
     "sources": [
         "Câu song ngữ: Tatoeba (tatoeba.org), CC-BY 2.0 FR, bản đóng gói của manythings.org/anki",
         "Từ điển Trung-Anh: CC-CEDICT (mdbg.net), CC BY-SA 4.0",

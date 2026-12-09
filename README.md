@@ -8,8 +8,10 @@ Edge có sẵn giọng đọc tiếng Trung tự nhiên (Xiaoxiao), nên ưu ti�
 ## Tính năng
 | Trang | Học gì |
 |---|---|
-| Thẻ từ | 211 từ tiếng Anh (IPA, cấp CEFR) + 340 từ tiếng Trung HSK 1–2 và thu mua/logistics (pinyin, **Hán Việt**). Lặp lại ngắt quãng (SM-2), 3 kiểu: Từ→Nghĩa, Nghĩa→Từ, Nghe→Nghĩa |
+| Thẻ từ | 211 từ tiếng Anh (IPA, cấp CEFR) + 340 từ tiếng Trung HSK 1–2 và thu mua/logistics (pinyin, **Hán Việt**). Lặp lại ngắt quãng (SM-2), 4 kiểu: Từ→Nghĩa, Nghĩa→Từ, Nghe→Nghĩa, Hán Việt→Chữ Hán. Mặt sau thẻ có **chiết tự Hán Việt** (飞机 = phi "bay" + cơ "máy") và cảnh báo bẫy Hán Việt |
 | Đọc song ngữ | 1.273 câu Anh–Trung–Việt (Tatoeba), chia HSK1 / HSK2 / Nâng cao, bấm từ để tra |
+| Bài tập | Đoán nghĩa qua Hán Việt, ghép câu, dịch Việt→Anh/Trung, hiểu câu, điền từ, **luyện đề dạng HSK 2** (đề tự sinh) |
+| Học qua hình ảnh | 113 từ có hình, học cùng lúc Anh + Trung: xem thẻ, nhìn hình chọn từ, nghe chọn hình, gõ từ |
 | Luyện nghe | Chép chính tả tiếng Anh, nghe hiểu tiếng Trung, sắp xếp câu Anh/Trung |
 | Luyện nói | Shadowing + chấm điểm phát âm bằng nhận dạng giọng nói (Chrome/Edge) |
 | Thanh điệu | Nghe và đoán thanh 1–4, so sánh với thanh tiếng Việt |
@@ -23,6 +25,9 @@ Tiến độ lưu trong trình duyệt (localStorage). Vào **Cài đặt → Xu
    - `en_tu_vung.tsv`: từ, loại từ, nghĩa, bộ
    - `mau_cau.tsv`: chủ đề, câu Anh, câu Trung, câu Việt
    - `vi_du_bo_sung.tsv`: câu ví dụ tự soạn
+   - `han_viet_chu.tsv`: nghĩa gốc từng chữ theo âm Hán Việt
+   - `ghi_chu_han_viet.tsv`: ghi chú bẫy Hán Việt / lưu ý
+   - `tu_hinh_anh.tsv`: từ vựng hình ảnh (emoji, Anh, Trung, pinyin, Hán Việt, nghĩa, chủ đề)
 2. Lần đầu: chạy `tools\tai_du_lieu.ps1` để tải dữ liệu gốc.
 3. Chạy `python tools\build_data.py` để tạo lại `data/data.js`.
 

@@ -301,3 +301,51 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: 14.5px; }
   .grade { gap: 6px; }
   .tone-grid { grid-template-columns: 1fr 1fr; }
 }
+
+/* ---------- Hán Việt chiết tự ---------- */
+.hv-box { margin: 12px auto 4px; padding: 12px 14px; border-radius: 14px; background: var(--surface-2); border: 1px solid var(--border); text-align: left; max-width: 560px; }
+.hv-box.hvk-same { border-color: var(--ok); }
+.hv-box.hvk-bay { border-color: var(--bad); background: var(--zh-soft); }
+.hv-box.hvk-luuy { border-color: var(--accent); }
+.hv-tiles { display: flex; flex-wrap: wrap; gap: 8px; }
+.hv-tile { display: flex; flex-direction: column; align-items: center; min-width: 74px; padding: 8px 10px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); }
+.hv-tile .zh { font-size: 26px; line-height: 1.2; }
+.hv-tile b { font-size: 14px; text-transform: capitalize; color: var(--accent); }
+.hv-tile small { font-size: 12.5px; color: var(--muted); text-align: center; max-width: 110px; }
+.hv-formula { margin-top: 10px; font-size: 15px; }
+.hv-formula b { text-transform: capitalize; }
+.hv-formula .hv-res { color: var(--ok); text-transform: none; }
+.hv-tag { margin-top: 8px; font-size: 13px; font-weight: 700; }
+.hv-note { margin-top: 4px; font-size: 14px; }
+.hv-big { font-size: 34px; font-weight: 700; text-transform: capitalize; color: var(--accent); }
+.hv-mini { text-transform: capitalize; color: var(--accent); font-weight: 600; }
+.pop-parts { display: flex; flex-direction: column; gap: 2px; margin-top: 4px; font-size: 13px; }
+.pop-note { margin-top: 6px; font-size: 13px; padding: 6px 8px; border-radius: 8px; background: var(--surface-2); }
+
+/* ---------- Bài tập ---------- */
+.tabs-scroll { overflow-x: auto; }
+.tabs-scroll .seg { flex-wrap: wrap; }
+.prac { max-width: 760px; margin: 0 auto; }
+.prompt-vi { font-size: 21px; font-weight: 600; text-align: center; margin: 8px 0 14px; }
+.blank { display: inline-block; padding: 0 6px; color: var(--accent); font-weight: 700; border-bottom: 2px solid var(--accent); }
+.zh-choice { display: flex; align-items: center; gap: 8px; }
+.star-line { text-align: center; font-size: 18px; font-weight: 600; margin: 10px 0 0; }
+.hsk-part { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; padding: 14px 16px; border-radius: 14px; border: 1.5px solid var(--border); background: var(--surface); cursor: pointer; font: inherit; color: inherit; transition: .15s; }
+.hsk-part:hover { border-color: var(--accent); transform: translateY(-1px); }
+.hsk-no { flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; color: #fff; background: linear-gradient(135deg, var(--accent), var(--accent-2)); }
+
+/* ---------- Học qua hình ảnh ---------- */
+.pic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.pic-card { text-align: center; padding: 14px 10px; display: flex; flex-direction: column; gap: 4px; align-items: center; }
+.pic-e { font-size: 58px; line-height: 1.1; cursor: pointer; transition: transform .15s; }
+.pic-e:hover { transform: scale(1.12); }
+.pic-en { font-weight: 700; font-size: 16px; }
+.pic-zh .zh { font-size: 22px; }
+.pic-vi { font-size: 13.5px; color: var(--muted); }
+.pic-big { font-size: 110px; line-height: 1.15; text-align: center; margin: 6px 0; }
+.pic-choices { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
+.pic-choice { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.pic-choice span { font-size: 56px; line-height: 1.2; }
+.pic-reveal { display: flex; gap: 14px; align-items: center; margin-top: 10px; padding: 10px 14px; border-radius: 14px; background: var(--surface-2); }
+.pic-mid { font-size: 54px; }
+@media (max-width: 600px) { .pic-choices { grid-template-columns: 1fr 1fr; } .pic-big { font-size: 84px; } .pic-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); } }
