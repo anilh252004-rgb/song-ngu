@@ -318,6 +318,22 @@ print("  Cấp độ CEFR-J:", dict(lv_count))
 # ---------------------------------------------------------------- phrases
 phrases = [{"topic": t, "en": en, "zh": segment(zh), "vi": vi} for t, en, zh, vi in ph_rows]
 
+# ---------------------------------------------------------------- hội thoại mẫu (shadowing, nhập vai)
+dialogues = []
+for line in open(SRC / "hoi_thoai.tsv", encoding="utf-8"):
+    if not line.strip() or line.startswith("#"):
+        continue
+    f = [x.strip() for x in line.rstrip("\n").split("\t")]
+    if f[0] == "D":
+        _, did, grp, title, ctx, ra, rb, gb = f
+        dialogues.append({"id": did, "group": grp, "title": title, "ctx": ctx,
+                          "roles": {"A": {"name": ra, "g": "f"}, "B": {"name": rb, "g": gb}}, "lines": [], "keys": []})
+    elif f[0] in ("A", "B"):
+        dialogues[-1]["lines"].append({"s": f[0], "en": f[1], "zh": segment(f[2]), "vi": f[3]})
+    elif f[0] == "K":
+        dialogues[-1]["keys"].append({"en": f[1], "zh": segment(f[2]), "vi": f[3]})
+print(f"Hội thoại: {len(dialogues)} bài, {sum(len(d['lines']) for d in dialogues)} câu")
+
 # ---------------------------------------------------------------- Hán Việt từng chữ + ghi chú
 hv_chars = defaultdict(list)  # chữ -> [[âm, nghĩa], ...]
 for c, am, nghia in read_tsv(SRC / "han_viet_chu.tsv", 3):
@@ -365,7 +381,7 @@ if need:
 
 # ---------------------------------------------------------------- từ điển tra nhanh
 used = set()
-for coll in (reading, phrases):
+for coll in (reading, phrases, [l for d in dialogues for l in d["lines"] + d["keys"]]):
     for s in coll:
         used.update(w for w, py in s["zh"] if py)
 for v in zh_vocab:
@@ -388,7 +404,7 @@ for w in used:
 
 data = {
     "zhVocab": zh_vocab, "enVocab": en_vocab, "reading": reading, "phrases": phrases, "dict": dic,
-    "hvChars": hv_chars, "hvNotes": hv_notes, "pictures": pictures,
+    "hvChars": hv_chars, "hvNotes": hv_notes, "pictures": pictures, "dialogues": dialogues,
     "sources": [
         "Câu song ngữ: Tatoeba (tatoeba.org), CC-BY 2.0 FR, bản đóng gói của manythings.org/anki",
         "Từ điển Trung-Anh: CC-CEDICT (mdbg.net), CC BY-SA 4.0",

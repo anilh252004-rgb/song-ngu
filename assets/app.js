@@ -238,7 +238,7 @@ let keyHandler = null;
 document.addEventListener("keydown", e => { if (keyHandler && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) keyHandler(e); });
 const ROUTES = {};
 function route() {
-  closePop(); keyHandler = null; if ("speechSynthesis" in window) speechSynthesis.cancel();
+  closePop(); keyHandler = null; dlgStop();
   const [path, qs] = (location.hash.slice(2) || "home").split("?");
   const params = Object.fromEntries(new URLSearchParams(qs || ""));
   const name = ROUTES[path] ? path : "home";
@@ -587,6 +587,7 @@ ROUTES.speak = () => {
       ${SR ? "" : `<div class="note warn" style="margin-top:14px">Trình duyệt này chưa hỗ trợ nhận dạng giọng nói. Mở web bằng <b>Chrome</b> hoặc <b>Edge</b> để được chấm điểm. Bạn vẫn có thể nghe và nhại lại.</div>`}
       <div class="row" style="margin-top:18px"><button class="btn" id="pv" ${SP.i ? "" : "disabled"}>← Câu trước</button><span class="spacer"></span><button class="btn" id="rnd">🎲 Ngẫu nhiên</button><button class="btn primary" id="nx">Câu tiếp →</button></div>
     </div>
+    <a class="card dlg-promo" href="#/dialogues">💬 <b>Muốn shadowing cả một cuộc hội thoại công việc?</b> Vào <u>Hội thoại & Shadowing</u>: 18 tình huống thu mua – logistics, có chế độ nhập vai.</a>
     <div class="card small" style="margin-top:16px"><b>Cách shadowing hiệu quả</b><ol style="margin:6px 0 0;padding-left:20px">
       <li>Nghe 2 lần ở tốc độ chậm, nhìn câu chữ.</li><li>Nghe tốc độ thường, nói đè theo cùng lúc (không cần hiểu hết).</li>
       <li>Bấm 🎙️ và tự nói cả câu. Đạt từ 80% trở lên thì sang câu tiếp.</li><li>Tiếng Trung: chú ý thanh điệu hơn tốc độ.</li></ol></div></div>`;
@@ -1066,6 +1067,186 @@ function picSpell(pool) {
     $("#nx").textContent = "Hình tiếp →"; speak(zh ? p.zh : p.en, PI.lang);
   };
   $("#nx").onclick = check; $("#ans").onkeydown = e => { if (e.key === "Enter") check(); };
+}
+
+/* ================= Hội thoại & Shadowing ================= */
+// Phải giống hệt VOICE trong tools/tao_am_thanh_hoi_thoai.py
+const DLG_VOICE = { en: { A: "en-US-JennyNeural", m: "en-US-GuyNeural", f: "en-GB-SoniaNeural" }, zh: { A: "zh-CN-XiaoxiaoNeural", m: "zh-CN-YunxiNeural", f: "zh-CN-XiaoyiNeural" } };
+const DL = { lang: "en", mode: "listen", rate: 1, vi: true, blind: false, rep: 1, role: "A", hint: false, run: 0, fin: null, cur: -1 };
+const DLGS = D.dialogues || [];
+const lineText = (l, lang) => lang === "zh" ? zhText(l.zh) : l.en;
+const dlgUrl = (d, l, lang) => `audio/dlg/${fnv1a(`${l.s === "A" ? DLG_VOICE[lang].A : DLG_VOICE[lang][d.roles.B.g]}|${lineText(l, lang)}`)}.mp3`;
+const wait = ms => new Promise(r => { const t = setTimeout(r, ms); const f = DL.fin; DL.fin = () => { clearTimeout(t); r(); if (f) f(); }; });
+function dlgStop() { DL.run++; const f = DL.fin; DL.fin = null; stopAudio(); if (f) f(); }
+function playLine(d, l, lang) { // phát 1 câu, trả về số giây đã phát
+  stopAudio();
+  const text = lineText(l, lang), t0 = performance.now();
+  return new Promise(res => {
+    let done = false; const fin = () => { if (!done) { done = true; DL.fin = null; res((performance.now() - t0) / 1000); } };
+    DL.fin = fin;
+    const a = new Audio(dlgUrl(d, l, lang)); a.playbackRate = DL.rate; a.preservesPitch = true;
+    a.onended = fin;
+    a.onerror = () => {
+      if (player !== a) return fin(); player = null;
+      if (!("speechSynthesis" in window)) return fin();
+      const u = new SpeechSynthesisUtterance(text); u.lang = lang === "en" ? "en-US" : "zh-CN";
+      const v = pickVoice(lang); if (v) u.voice = v; u.rate = DL.rate * 0.95; u.onend = fin; u.onerror = fin;
+      speechSynthesis.speak(u);
+    };
+    player = a; a.play().catch(err => { if (err.name === "AbortError") fin(); else a.onerror(); });
+  });
+}
+function listenOnce(lang) { // nhận dạng giọng nói 1 lần → danh sách câu máy nghe được
+  return new Promise((res, rej) => {
+    const r = new SR(); r.lang = lang === "zh" ? "zh-CN" : "en-US"; r.interimResults = false; r.maxAlternatives = 3;
+    let got = false;
+    r.onresult = e => { got = true; res([...e.results[0]].map(a => a.transcript)); };
+    r.onerror = e => rej(e.error); r.onend = () => { if (!got) rej("no-speech"); };
+    r.start();
+  });
+}
+function scoreSpeech(target, alts, lang) {
+  const tgt = lang === "zh" ? zhChars(target) : enWords(target); let best = null;
+  for (const said of alts) { const d = lcsDiff(tgt, lang === "zh" ? zhChars(said) : enWords(said)); if (!best || d.score > best.score) best = { ...d, said }; }
+  return best;
+}
+const scoreHTML = (b, lang) => { const pct = Math.round(b.score * 100); return `<span class="score-pill" style="background:${pct >= 80 ? "var(--ok)" : pct >= 50 ? "var(--warn)" : "var(--bad)"}">${pct}%</span>
+  <span class="diff">${b.out.filter(x => x.k !== "add").map(x => `<span class="${x.k}">${esc(x.t)}</span>`).join(lang === "zh" ? "" : " ")}</span>
+  <span class="small muted"> · Máy nghe: “${esc(b.said)}”</span>`; };
+
+ROUTES.dialogues = p => { dlgStop(); return p.id && DLGS.find(d => d.id === p.id) ? dlgView(DLGS.find(d => d.id === p.id)) : dlgList(); };
+function dlgList() {
+  const prog = S.dlg || {}, groups = [...new Set(DLGS.map(d => d.group))];
+  view.innerHTML = `<div class="page-head"><div><h1>Hội thoại & Shadowing</h1><p>${DLGS.length} hội thoại ngắn theo đúng quy trình công việc thu mua – logistics, có cả tiếng Anh và tiếng Trung, mỗi vai một giọng đọc.</p></div></div>
+    <div class="card method"><b>Cách học 1 hội thoại (10–15 phút)</b>
+      <div class="steps">${[["📖", "Nghe & hiểu", "Nghe cả bài 2 lần, bật nghĩa tiếng Việt."], ["🗣️", "Shadowing", "Nghe từng câu rồi nói đuổi theo trong khoảng lặng. Lặp 2–3 lần."], ["🎭", "Nhập vai", "Bạn đóng 1 vai, máy đóng vai kia, chấm điểm từng câu."], ["💼", "Dùng ngay", "Học 3–4 mẫu câu then chốt, áp vào email hoặc cuộc gọi thật trong tuần."]].map(([i, t, d], k) => `<div class="step"><span class="step-n">${i}</span><div><b>${k + 1}. ${t}</b><br><span class="small muted">${d}</span></div></div>`).join("")}</div></div>
+    ${groups.map(g => `<h2 class="sec-title">${esc(g)}</h2><div class="dlg-grid">${DLGS.filter(d => d.group === g).map(d => { const pr = prog[d.id] || {}; return `<a class="card dlg-card" href="#/dialogues?id=${d.id}">
+      <div class="row"><b>${esc(d.title)}</b><span class="spacer"></span>${pr.best != null ? `<span class="tag vi">🎭 ${pr.best}%</span>` : ""}${pr.sh ? `<span class="tag">🗣️ ×${pr.sh}</span>` : ""}</div>
+      <p class="small muted" style="margin:6px 0">${esc(d.ctx)}</p>
+      <div class="small"><span class="who A">A</span> ${esc(d.roles.A.name)} · <span class="who B">B</span> ${esc(d.roles.B.name)} · ${d.lines.length} câu</div></a>`; }).join("")}</div>`).join("")}`;
+}
+function dlgView(d) {
+  const L = DL.lang, roleName = s => d.roles[s].name.split(" – ")[0];
+  const idx = DLGS.indexOf(d), nextD = DLGS[idx + 1];
+  view.innerHTML = `<div class="page-head"><div><a href="#/dialogues" class="small">← Tất cả hội thoại</a><h1 style="margin-top:4px">${esc(d.title)}</h1><p>${esc(d.ctx)}</p></div></div>
+    <div class="toolbar"><div class="seg" id="dl-lang">${[["en", "EN Tiếng Anh"], ["zh", "中 Tiếng Trung"]].map(([k, t]) => `<button data-k="${k}" class="${L === k ? "on" : ""}">${t}</button>`).join("")}</div>
+      <div class="seg" id="dl-mode">${[["listen", "📖 Nghe & hiểu"], ["shadow", "🗣️ Shadowing"], ["role", "🎭 Nhập vai"]].map(([k, t]) => `<button data-k="${k}" class="${DL.mode === k ? "on" : ""}">${t}</button>`).join("")}</div></div>
+    <div class="toolbar small">
+      <span>Tốc độ</span><div class="seg" id="dl-rate">${[[0.75, "0.75×"], [0.9, "0.9×"], [1, "1×"]].map(([k, t]) => `<button data-k="${k}" class="${DL.rate === k ? "on" : ""}">${t}</button>`).join("")}</div>
+      <label class="switch"><input type="checkbox" id="dl-vi" ${DL.vi ? "checked" : ""}>Nghĩa tiếng Việt</label>
+      ${DL.mode === "shadow" ? `<span>Lặp mỗi câu</span><div class="seg" id="dl-rep">${[1, 2, 3].map(k => `<button data-k="${k}" class="${DL.rep === k ? "on" : ""}">${k}×</button>`).join("")}</div>
+        <label class="switch"><input type="checkbox" id="dl-blind" ${DL.blind ? "checked" : ""}>Che chữ (shadowing mù)</label>` : ""}
+      ${DL.mode === "role" ? `<span>Bạn đóng vai</span><div class="seg" id="dl-role">${["A", "B"].map(k => `<button data-k="${k}" class="${DL.role === k ? "on" : ""}">${k}: ${esc(roleName(k))}</button>`).join("")}</div>
+        <label class="switch"><input type="checkbox" id="dl-hint" ${DL.hint ? "checked" : ""}>Hiện câu gợi ý</label>` : ""}
+    </div>
+    <div class="dlg-layout"><div class="card dlg-box">
+      <div class="dlg-roles"><span><span class="who A">A</span> ${esc(d.roles.A.name)}</span><span><span class="who B">B</span> ${esc(d.roles.B.name)}</span></div>
+      <div id="dl-lines">${d.lines.map((l, i) => `<div class="bubble ${l.s}" data-i="${i}">
+        <div class="b-head"><span class="who ${l.s}">${l.s}</span> <span class="small muted">${esc(roleName(l.s))}</span><span class="spacer"></span><button class="icon-btn sm" data-play="${i}" title="Nghe câu này">🔊</button></div>
+        <div class="b-text">${L === "zh" ? zhHTML(l.zh, "sm") : `<span class="b-en">${enHTML(l.en)}</span>`}</div>
+        <div class="b-vi ${DL.vi ? "" : "hide"}">${esc(l.vi)}</div><div class="b-score"></div></div>`).join("")}</div>
+      <div class="dlg-bar" id="dl-bar"></div></div>
+      <div class="card dlg-keys"><h3 style="margin:0 0 8px">💼 Mẫu câu then chốt</h3>
+        ${d.keys.map(k => `<div class="key-row"><div class="row"><b>${enHTML(k.en)}</b><span class="spacer"></span><button class="icon-btn sm" data-say="${esc(k.en)}" data-lang="en">EN</button><button class="icon-btn sm" data-say="${esc(zhText(k.zh))}" data-lang="zh">中</button></div>
+          <div>${zhHTML(k.zh, "sm")}</div><div class="small muted">${esc(k.vi)}</div></div>`).join("")}
+        <p class="small" style="margin:10px 0 0">✍️ <b>Thực hành:</b> viết 2 câu của riêng bạn dùng các mẫu trên cho công việc thật (email hỏi giá, cuộc gọi với forwarder…).</p>
+        ${nextD ? `<a class="btn" style="margin-top:10px;width:100%;justify-content:center" href="#/dialogues?id=${nextD.id}">Bài tiếp: ${esc(nextD.title)} →</a>` : ""}</div></div>`;
+  const re = () => { dlgStop(); dlgView(d); };
+  $$("#dl-lang button").forEach(b => b.onclick = () => { DL.lang = b.dataset.k; re(); });
+  $$("#dl-mode button").forEach(b => b.onclick = () => { DL.mode = b.dataset.k; re(); });
+  $$("#dl-rate button").forEach(b => b.onclick = () => { DL.rate = +b.dataset.k; re(); });
+  $$("#dl-rep button").forEach(b => b.onclick = () => { DL.rep = +b.dataset.k; re(); });
+  $$("#dl-role button").forEach(b => b.onclick = () => { DL.role = b.dataset.k; re(); });
+  $("#dl-vi").onchange = e => { DL.vi = e.target.checked; $$(".b-vi").forEach(x => x.classList.toggle("hide", !DL.vi)); };
+  if ($("#dl-blind")) $("#dl-blind").onchange = e => { DL.blind = e.target.checked; re(); };
+  if ($("#dl-hint")) $("#dl-hint").onchange = e => { DL.hint = e.target.checked; re(); };
+  $$("[data-play]").forEach(b => b.onclick = async e => { e.stopPropagation(); dlgStop(); const i = +b.dataset.play; mark(i); await playLine(d, d.lines[i], L); mark(-1); });
+  const bubbles = $$(".bubble"), bar = $("#dl-bar");
+  const mark = (i, cls = "cur") => { bubbles.forEach((b, k) => b.classList.toggle(cls, k === i)); if (i >= 0) bubbles[i].scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+  const saveProg = patch => { S.dlg ||= {}; S.dlg[d.id] = { ...(S.dlg[d.id] || {}), ...patch }; save(); };
+  if (DL.mode === "shadow" && DL.blind) bubbles.forEach(b => $(".b-text", b).classList.add("mask"));
+
+  if (DL.mode === "listen") {
+    const idle = () => { bar.innerHTML = `<button class="btn primary" id="dl-go">▶ Nghe cả bài</button><span class="small muted">Bấm 🔊 ở từng câu để nghe riêng. Bấm vào từ (tiếng Anh / Trung) để tra nghĩa.</span>`; $("#dl-go").onclick = go; };
+    const go = async () => {
+      dlgStop(); const run = DL.run;
+      bar.innerHTML = `<button class="btn" id="dl-stop">⏹ Dừng</button><span class="small muted">Đang phát…</span>`; $("#dl-stop").onclick = () => { dlgStop(); mark(-1); idle(); };
+      for (let i = 0; i < d.lines.length; i++) { if (run !== DL.run) return; mark(i); await playLine(d, d.lines[i], L); if (run !== DL.run) return; await wait(450); }
+      if (run === DL.run) { mark(-1); idle(); }
+    };
+    idle();
+  } else if (DL.mode === "shadow") {
+    const idle = (msg = "") => { bar.innerHTML = `<button class="btn primary" id="dl-go">▶ Bắt đầu shadowing</button>${SR ? `<button class="btn" id="dl-mic" ${DL.cur < 0 ? "disabled" : ""}>🎙️ Chấm câu vừa nghe</button>` : ""}<span class="small muted">${msg || "Nghe một câu → máy dừng lại → bạn nói đuổi theo đúng nhịp, ngữ điệu."}</span>`; $("#dl-go").onclick = go; if ($("#dl-mic")) $("#dl-mic").onclick = micCur; };
+    const micCur = async () => {
+      const i = DL.cur; if (i < 0) return; const l = d.lines[i], box = $(".b-score", bubbles[i]);
+      box.innerHTML = `<span class="small muted">🎙️ Đang nghe… hãy nói câu này</span>`;
+      try { const b = scoreSpeech(lineText(l, L), await listenOnce(L), L); box.innerHTML = scoreHTML(b, L); logPractice(b.score >= .8); }
+      catch (e) { box.innerHTML = `<span class="small muted">Không nhận được giọng nói (${esc(String(e))}).</span>`; }
+    };
+    const go = async () => {
+      dlgStop(); const run = DL.run;
+      bar.innerHTML = `<button class="btn" id="dl-stop">⏹ Dừng</button><div class="turn-meter"><i id="dl-meter"></i></div><span class="small" id="dl-st"></span>`;
+      $("#dl-stop").onclick = () => { dlgStop(); idle(); };
+      for (let i = 0; i < d.lines.length; i++) {
+        DL.cur = i;
+        for (let r = 0; r < DL.rep; r++) {
+          if (run !== DL.run) return;
+          mark(i); $("#dl-st").textContent = `Câu ${i + 1}/${d.lines.length} · nghe${DL.rep > 1 ? ` (lần ${r + 1}/${DL.rep})` : ""}`;
+          const dur = await playLine(d, d.lines[i], L); if (run !== DL.run) return;
+          const gap = Math.max(1600, dur * 1000 * 1.15 + 700);
+          mark(i, "you"); $("#dl-st").textContent = "🗣️ Đến lượt bạn – nói lại câu vừa nghe";
+          const m = $("#dl-meter"); m.style.transition = "none"; m.style.width = "100%"; void m.offsetWidth; m.style.transition = `width ${gap}ms linear`; m.style.width = "0%";
+          await wait(gap); bubbles[i].classList.remove("you");
+        }
+        if (DL.blind) $(".b-text", bubbles[i]).classList.remove("mask");
+      }
+      if (run !== DL.run) return;
+      mark(-1); saveProg({ sh: ((S.dlg || {})[d.id]?.sh || 0) + 1 }); logPractice(true);
+      idle("🎉 Xong một lượt! Lượt sau thử tốc độ 1× hoặc bật “Che chữ”.");
+    };
+    idle();
+  } else {
+    const me = DL.role, lines = d.lines;
+    bubbles.forEach((b, i) => { if (lines[i].s === me) { b.classList.add("mine"); if (!DL.hint) $(".b-text", b).classList.add("mask"); } });
+    const scores = [];
+    const idle = (msg = "") => { bar.innerHTML = `<button class="btn primary" id="dl-go">▶ Bắt đầu nhập vai</button><span class="small muted">${msg || `Bạn là <b>${esc(d.roles[me].name)}</b>. Đến lượt bạn, nhìn nghĩa tiếng Việt và nói câu tiếng ${L === "zh" ? "Trung" : "Anh"}.`}</span>`; $("#dl-go").onclick = go; };
+    const myTurn = (i, run) => new Promise(res => {
+      const l = lines[i], box = $(".b-score", bubbles[i]);
+      const after = async b => {
+        if (run !== DL.run) return;
+        if (b) { box.innerHTML = scoreHTML(b, L); scores.push(Math.round(b.score * 100)); logPractice(b.score >= .8); }
+        $(".b-text", bubbles[i]).classList.remove("mask");
+        bar.innerHTML = `<button class="btn" id="dl-stop">⏹ Dừng</button><span class="small muted">Nghe câu mẫu…</span>`; $("#dl-stop").onclick = () => { dlgStop(); idle(); };
+        await playLine(d, l, L); res();
+      };
+      bar.innerHTML = `<button class="btn" id="dl-stop">⏹ Dừng</button>${SR ? `<button class="btn primary" id="dl-mic">🎙️ Nói</button>` : ""}<button class="btn ${SR ? "" : "primary"}" id="dl-skip">${SR ? "Nghe mẫu" : "Mình nói xong → nghe mẫu"}</button>
+        <span class="small"><b>Lượt bạn:</b> ${esc(l.vi)}</span>`;
+      $("#dl-stop").onclick = () => { dlgStop(); idle(); };
+      $("#dl-skip").onclick = () => after(null);
+      if ($("#dl-mic")) $("#dl-mic").onclick = async () => {
+        $("#dl-mic").disabled = true; box.innerHTML = `<span class="small muted">🎙️ Đang nghe…</span>`;
+        try { after(scoreSpeech(lineText(l, L), await listenOnce(L), L)); }
+        catch (e) { box.innerHTML = `<span class="small muted">Không nghe rõ (${esc(String(e))}). Bấm 🎙️ để thử lại.</span>`; $("#dl-mic").disabled = false; }
+      };
+    });
+    const go = async () => {
+      dlgStop(); const run = DL.run; scores.length = 0;
+      $$(".b-score").forEach(x => x.innerHTML = "");
+      if (!DL.hint) bubbles.forEach((b, i) => { if (lines[i].s === me) $(".b-text", b).classList.add("mask"); });
+      for (let i = 0; i < lines.length; i++) {
+        if (run !== DL.run) return; mark(i);
+        if (lines[i].s === me) await myTurn(i, run);
+        else { bar.innerHTML = `<button class="btn" id="dl-stop">⏹ Dừng</button><span class="small muted">${esc(roleName(lines[i].s))} đang nói…</span>`; $("#dl-stop").onclick = () => { dlgStop(); idle(); }; await playLine(d, lines[i], L); await wait(350); }
+      }
+      if (run !== DL.run) return;
+      mark(-1);
+      const avg = scores.length ? Math.round(scores.reduce((a, b) => a + b, 0) / scores.length) : null;
+      if (avg != null) saveProg({ best: Math.max(avg, (S.dlg || {})[d.id]?.best || 0) });
+      idle(avg != null ? `🎉 Hoàn thành! Điểm trung bình <b>${avg}%</b>. ${avg >= 80 ? "Rất tốt – thử đổi vai nhé." : "Luyện shadowing thêm rồi thử lại."}` : "🎉 Hoàn thành! Thử đổi vai để luyện câu của người kia.");
+    };
+    idle();
+  }
+  keyHandler = e => { if (e.key === "Escape") { dlgStop(); dlgView(d); } };
 }
 
 /* ================= Mẫu câu ================= */

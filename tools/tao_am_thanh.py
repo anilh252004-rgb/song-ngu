@@ -36,6 +36,8 @@ texts.update(D["dict"].keys())
 for p in D.get("pictures", []):
     texts.add(p["zh"])
     texts.add(f"这是{p['zh']}。")  # câu nghe ở phần Luyện đề HSK 2
+for d in D.get("dialogues", []):
+    texts.update(join(k["zh"]) for k in d["keys"])  # mẫu câu then chốt
 texts.add("你好，很高兴认识你。")  # câu thử giọng ở trang Cài đặt
 texts = sorted(t for t in texts if t.strip())
 

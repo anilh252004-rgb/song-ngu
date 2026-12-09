@@ -1,0 +1,251 @@
+# Hội thoại mẫu ngắn theo quy trình công việc thu mua – logistics (tự soạn; chủ đề tham khảo bộ sách Business English).
+# Dòng D: D | mã | nhóm | tiêu đề | bối cảnh | tên vai A | tên vai B | giới tính vai B (m/f)
+# Dòng lời thoại: A hoặc B | tiếng Anh | tiếng Trung | tiếng Việt
+# Dòng K (mẫu câu then chốt): K | tiếng Anh | tiếng Trung | giải thích tiếng Việt
+# Các cột cách nhau bằng TAB. Tên người, công ty đều là hư cấu.
+
+D	d01	1. Làm quen & điện thoại	Giới thiệu bản thân với đối tác	Lần đầu gặp quản lý bán hàng của nhà cung cấp bao bì.	Lan – Nhân viên thu mua	Mr Chen – Quản lý bán hàng	m
+B	Good morning. You must be Lan from Minh An Trading.	早上好。您一定是明安贸易的阿兰吧。	Chào buổi sáng. Chắc chị là Lan bên Minh An Trading.
+A	Yes, that's right. Nice to meet you, Mr Chen.	对，是我。陈经理，很高兴认识您。	Vâng, đúng rồi. Rất vui được gặp anh Chen.
+B	Nice to meet you too. What do you do at Minh An?	我也很高兴认识您。您在明安负责什么工作？	Tôi cũng rất vui được gặp chị. Chị làm gì ở Minh An?
+A	I work in the purchasing department. I'm in charge of packaging materials.	我在采购部工作，负责包装材料。	Tôi làm ở phòng thu mua. Tôi phụ trách vật tư bao bì.
+B	So you deal with suppliers every day.	那您每天都要跟供应商打交道。	Vậy là ngày nào chị cũng làm việc với nhà cung cấp.
+A	Exactly. A lot of my work involves comparing quotations and following up orders.	没错。我的工作主要是比较报价和跟进订单。	Đúng vậy. Phần lớn công việc của tôi là so sánh báo giá và theo dõi đơn hàng.
+B	Great. Here's my business card.	太好了。这是我的名片。	Tuyệt. Đây là danh thiếp của tôi.
+A	Thank you. And here's mine. Let's keep in touch.	谢谢，这是我的。我们保持联系吧。	Cảm ơn anh, còn đây là của tôi. Mình giữ liên lạc nhé.
+K	I'm in charge of ...	我负责……	Tôi phụ trách… (nói trách nhiệm chính của mình).
+K	A lot of my work involves + V-ing	我的工作主要是……	Phần lớn công việc của tôi là… Sau "involves" dùng V-ing.
+K	Here's my business card.	这是我的名片。	Đưa danh thiếp. Với đối tác châu Á, nên đưa và nhận bằng hai tay.
+K	Let's keep in touch.	我们保持联系吧。	Mình giữ liên lạc nhé. Câu chào kết thúc lịch sự.
+
+D	d02	1. Làm quen & điện thoại	Gọi điện gặp đúng người	Gọi tổng đài nhà cung cấp, người cần gặp đang họp.	Lan – Nhân viên thu mua	Lễ tân nhà cung cấp	f
+B	Good afternoon, Sunrise Packaging. How can I help you?	下午好，阳光包装公司。请问有什么可以帮您？	Chào buổi chiều, Sunrise Packaging xin nghe. Tôi có thể giúp gì ạ?
+A	Hello, this is Lan from Minh An Trading. Could I speak to Mr Chen, please?	您好，我是明安贸易的阿兰。请问陈经理在吗？	Xin chào, tôi là Lan bên Minh An Trading. Cho tôi gặp anh Chen được không ạ?
+B	I'm afraid he's in a meeting at the moment.	不好意思，他现在正在开会。	Rất tiếc, anh ấy đang họp.
+A	I see. When will he be available?	好的。他什么时候有空？	Tôi hiểu. Khi nào anh ấy rảnh ạ?
+B	He should be free after three. Would you like to leave a message?	他三点以后应该有空。您要留言吗？	Sau ba giờ chắc anh ấy rảnh. Chị có muốn để lại lời nhắn không?
+A	Yes, please. Could you ask him to call me back about our order?	好的，麻烦您请他给我回电话，是关于我们订单的事。	Vâng. Nhờ chị bảo anh ấy gọi lại cho tôi về đơn hàng của chúng tôi.
+B	Of course. Does he have your number?	当然可以。他有您的电话号码吗？	Dạ được. Anh ấy có số điện thoại của chị chưa?
+A	Yes, he does. Thank you for your help.	有的。谢谢您的帮助。	Có rồi ạ. Cảm ơn chị đã giúp.
+K	This is ... from ...	我是……公司的……	Giới thiệu mình qua điện thoại. Dùng "This is", không dùng "I am".
+K	Could I speak to ..., please?	请问……在吗？	Xin gặp ai đó qua điện thoại.
+K	I'm afraid he's in a meeting.	不好意思，他正在开会。	Báo người cần gặp không có mặt. "I'm afraid" = rất tiếc (lịch sự).
+K	Could you ask him to call me back?	麻烦您请他给我回电话。	Nhờ người nghe máy nhắn gọi lại.
+
+D	d03	2. Tìm nhà cung cấp	Gặp nhà cung cấp ở hội chợ	Ghé gian hàng một nhà sản xuất túi giấy tại hội chợ thương mại.	Lan – Nhân viên thu mua	Mr Wang – Đại diện gian hàng	m
+B	Hello, welcome to our booth. Is this your first time at the fair?	您好，欢迎来到我们的展位。您是第一次来展会吗？	Xin chào, chào mừng chị đến gian hàng. Đây là lần đầu chị đến hội chợ à?
+A	No, I came last year too. Your new paper bags look interesting.	不是，我去年也来过。你们的新款纸袋看起来很不错。	Không, năm ngoái tôi cũng đến. Mẫu túi giấy mới của anh trông hay đấy.
+B	Thank you. They're made from recycled paper, and they're very strong.	谢谢。它们是用再生纸做的，非常结实。	Cảm ơn chị. Túi làm từ giấy tái chế và rất chắc.
+A	That might be exactly what we're looking for.	这可能正是我们在找的。	Có thể đó đúng là thứ chúng tôi đang tìm.
+B	What line of business are you in?	您是做哪一行的？	Chị kinh doanh lĩnh vực gì?
+A	We're a food company. We need eco-friendly packaging for our stores.	我们是食品公司，门店需要环保包装。	Chúng tôi là công ty thực phẩm, cần bao bì thân thiện môi trường cho cửa hàng.
+B	Here's our catalogue. Could I have your business card?	这是我们的产品目录。可以给我一张您的名片吗？	Đây là catalogue của chúng tôi. Chị cho tôi xin danh thiếp được không?
+A	Sure. Could you send me your price list after the fair?	当然。展会结束后，您能把价格表发给我吗？	Được chứ. Sau hội chợ anh gửi bảng giá cho tôi được không?
+K	Is this your first time at ...?	您是第一次来……吗？	Câu mở đầu nói chuyện xã giao (small talk) tự nhiên.
+K	That might be exactly what we're looking for.	这可能正是我们在找的。	Thể hiện quan tâm nhưng chưa cam kết mua.
+K	What line of business are you in?	您是做哪一行的？	Hỏi đối phương kinh doanh lĩnh vực gì.
+K	Could you send me your price list?	您能把价格表发给我吗？	Xin bảng giá, bước theo dõi tiếp (follow-up) sau hội chợ.
+
+D	d04	2. Tìm nhà cung cấp	Hỏi giá (RFQ) qua điện thoại	Gọi nhà cung cấp để hỏi giá, số lượng tối thiểu và thời gian giao hàng.	Lan – Nhân viên thu mua	Mr Chen – Quản lý bán hàng	m
+A	Mr Chen, we're interested in your recycled paper bags. Could you give me a quotation?	陈经理，我们对你们的再生纸袋很感兴趣。您能给我报个价吗？	Anh Chen, chúng tôi quan tâm đến túi giấy tái chế của anh. Anh báo giá cho tôi được không?
+B	Of course. How many pieces do you need?	当然可以。您需要多少个？	Tất nhiên rồi. Chị cần bao nhiêu chiếc?
+A	About fifty thousand pieces a month. What's your minimum order quantity?	每个月大约五万个。你们的最小起订量是多少？	Khoảng năm mươi nghìn chiếc mỗi tháng. Số lượng đặt hàng tối thiểu của anh là bao nhiêu?
+B	Our MOQ is twenty thousand pieces. The unit price is twelve cents, FOB Guangzhou.	我们的起订量是两万个，单价是0.12美元，广州离岸价。	MOQ của chúng tôi là hai mươi nghìn chiếc. Đơn giá 12 cent, FOB Quảng Châu.
+A	What's the lead time?	交货期是多久？	Thời gian giao hàng là bao lâu?
+B	About twenty-five days after we receive the deposit.	收到定金以后大约二十五天。	Khoảng hai mươi lăm ngày sau khi chúng tôi nhận tiền cọc.
+A	Could you send us some samples before we place an order?	下单之前，你们能寄一些样品给我们吗？	Trước khi đặt hàng, anh gửi cho chúng tôi ít hàng mẫu được không?
+B	Sure. I'll email you a formal quotation today and send the samples tomorrow.	没问题。我今天把正式报价单发邮件给您，样品明天寄出。	Được. Hôm nay tôi gửi email báo giá chính thức, ngày mai gửi hàng mẫu.
+K	Could you give me a quotation for ...?	您能给我报个……的价吗？	Yêu cầu báo giá.
+K	What's your minimum order quantity?	你们的最小起订量是多少？	Hỏi số lượng đặt hàng tối thiểu (MOQ).
+K	What's the lead time?	交货期是多久？	Hỏi thời gian từ lúc đặt hàng đến lúc giao (lead time).
+K	before we place an order	下单之前	Trước khi đặt hàng. "Place an order" = đặt hàng.
+
+D	d05	3. Đàm phán	Mở đầu đàm phán và chốt chương trình	Buổi đàm phán hợp đồng năm với nhà cung cấp bắt đầu.	Lan – Nhân viên thu mua	Mr Chen – Quản lý bán hàng	m
+A	Thank you for coming today, Mr Chen. We're very happy to be meeting you.	陈经理，谢谢您今天过来。很高兴能和您见面。	Cảm ơn anh Chen hôm nay đã đến. Chúng tôi rất vui được gặp anh.
+B	Thank you for inviting us. We hope to find a solution that works for both of us.	谢谢邀请。希望我们能找到一个双赢的方案。	Cảm ơn chị đã mời. Hy vọng chúng ta tìm được giải pháp có lợi cho cả hai bên.
+A	Me too. Shall we look at the agenda first?	我也是。我们先看一下议程好吗？	Tôi cũng vậy. Mình xem chương trình họp trước nhé?
+B	Good idea. What would you like to discuss?	好主意。您想讨论哪些内容？	Ý hay đấy. Chị muốn bàn những gì?
+A	There are three points: price, payment terms, and the delivery schedule.	一共有三点：价格、付款条件和交货计划。	Có ba điểm: giá, điều khoản thanh toán và lịch giao hàng.
+B	That's fine with us. Could we also talk about a long-term contract?	我们没问题。我们也可以谈谈长期合同吗？	Chúng tôi đồng ý. Mình bàn thêm về hợp đồng dài hạn được không?
+A	Sure, let's add it as the last point. Right, let's get down to business.	当然，把它加为最后一点。好，那我们开始谈正事吧。	Được, mình thêm vào làm điểm cuối. Rồi, chúng ta vào việc chính nhé.
+K	We hope to find a solution that works for both of us.	希望我们能找到一个双赢的方案。	Đặt tinh thần đôi bên cùng có lợi (win-win) ngay từ đầu.
+K	Shall we look at the agenda first?	我们先看一下议程好吗？	Đề nghị thống nhất chương trình trước khi đàm phán.
+K	Let's get down to business.	我们开始谈正事吧。	Chuyển từ xã giao sang công việc chính.
+
+D	d06	3. Đàm phán	Đàm phán giá: đề xuất và đề xuất ngược	Nhà cung cấp chào giá cao hơn đối thủ, hai bên mặc cả.	Lan – Nhân viên thu mua	Mr Chen – Quản lý bán hàng	m
+B	Our price for the paper bags is twelve cents per piece.	纸袋的价格是每个0.12美元。	Giá túi giấy của chúng tôi là 12 cent một chiếc.
+A	To be honest, that's higher than we expected. Another supplier offered us ten cents.	说实话，这比我们预期的高。另一家供应商给我们的报价是0.10美元。	Thật lòng mà nói, giá đó cao hơn chúng tôi dự tính. Một nhà cung cấp khác chào 10 cent.
+B	I understand, but our quality is much better, and we always deliver on time.	我理解，但我们的质量好得多，而且一直准时交货。	Tôi hiểu, nhưng chất lượng của chúng tôi tốt hơn nhiều và luôn giao đúng hạn.
+A	That's true. What if we order eighty thousand pieces a month?	确实是这样。如果我们每个月订八万个呢？	Đúng là vậy. Nếu chúng tôi đặt tám mươi nghìn chiếc mỗi tháng thì sao?
+B	If you order eighty thousand pieces, we can offer eleven cents.	如果你们订八万个，我们可以给0.11美元。	Nếu chị đặt tám mươi nghìn chiếc, chúng tôi có thể chào 11 cent.
+A	Could you go down to ten and a half cents if we sign a one-year contract?	如果我们签一年的合同，能降到0.105美元吗？	Nếu chúng tôi ký hợp đồng một năm, anh giảm xuống 10,5 cent được không?
+B	I'm afraid that's as far as we can go. But we can print your logo for free.	恐怕这是我们的底价了。不过我们可以免费印你们的标志。	Rất tiếc đó là mức thấp nhất của chúng tôi. Nhưng chúng tôi có thể in logo miễn phí cho chị.
+A	OK, that sounds reasonable. Let me discuss it with my manager.	好的，听起来挺合理。我跟我的经理商量一下。	Được, nghe cũng hợp lý. Để tôi bàn với quản lý của tôi.
+K	That's higher than we expected.	这比我们预期的高。	Phản hồi giá cao mà không gay gắt.
+K	What if we ...?	如果我们……呢？	Đưa ra một phương án thử để mở đường.
+K	If you ..., we can ...	如果你们……，我们可以……	Gắn nhượng bộ với điều kiện. Nguyên tắc: không nhượng bộ miễn phí.
+K	I'm afraid that's as far as we can go.	恐怕这是我们的底价了。	Báo đã chạm giới hạn (giá sàn).
+
+D	d07	3. Đàm phán	Điều khoản thanh toán và chốt thỏa thuận	Thương lượng cách thanh toán rồi tóm tắt và chốt.	Lan – Nhân viên thu mua	Mr Chen – Quản lý bán hàng	m
+A	Now, let's talk about payment terms. We'd prefer to pay thirty days after delivery.	现在我们谈谈付款条件。我们希望交货后三十天付款。	Giờ mình bàn điều khoản thanh toán. Chúng tôi muốn trả tiền 30 ngày sau khi giao hàng.
+B	Normally we ask for a thirty percent deposit and the balance before shipment.	一般我们要求先付百分之三十的定金，余款在发货前付清。	Thông thường chúng tôi yêu cầu cọc 30%, phần còn lại trả trước khi giao hàng.
+A	That's difficult for us. Could we pay the balance against a copy of the bill of lading?	这对我们来说有点难。我们可以凭提单副本支付余款吗？	Như vậy hơi khó cho chúng tôi. Chúng tôi trả phần còn lại khi nhận bản sao vận đơn được không?
+B	I think we could accept that, as long as the deposit stays at thirty percent.	只要定金还是百分之三十，我想我们可以接受。	Tôi nghĩ chúng tôi có thể chấp nhận, miễn là tiền cọc vẫn là 30%.
+A	Agreed. So, to summarize: eleven cents, a thirty percent deposit, and the balance against the B/L copy.	同意。那我总结一下：单价0.11美元，百分之三十定金，余款凭提单副本支付。	Đồng ý. Vậy tóm lại: 11 cent, cọc 30%, phần còn lại trả khi có bản sao vận đơn.
+B	That's right. It's a deal!	没错，成交！	Đúng vậy. Chốt nhé!
+A	Great. I'll send you an email today confirming everything.	太好了。我今天会发邮件确认所有内容。	Tuyệt. Hôm nay tôi sẽ gửi email xác nhận lại toàn bộ.
+K	We'd prefer to ...	我们希望……	Nêu mong muốn một cách lịch sự.
+K	as long as ...	只要……	"Miễn là…": đặt điều kiện kèm khi đồng ý.
+K	So, to summarize: ...	那我总结一下：……	Tóm tắt trước khi chốt để tránh hiểu nhầm.
+K	It's a deal!	成交！	Chốt thỏa thuận.
+K	I'll send you an email confirming everything.	我会发邮件确认所有内容。	Luôn xác nhận lại bằng văn bản sau khi đàm phán.
+
+D	d08	4. Đặt hàng	Đặt hàng và xác nhận chi tiết	Đặt đơn đầu tiên theo hợp đồng mới, đọc lại số liệu để tránh nhầm.	Lan – Nhân viên thu mua	Mr Chen – Quản lý bán hàng	m
+A	Hi Mr Chen. We'd like to place our first order under the new contract.	陈经理您好。我们想按照新合同下第一个订单。	Chào anh Chen. Chúng tôi muốn đặt đơn hàng đầu tiên theo hợp đồng mới.
+B	Great! Let me just write this down. Which item is it?	太好了！我记一下。是哪个产品？	Tuyệt quá! Để tôi ghi lại. Mặt hàng nào vậy chị?
+A	The medium paper bag, item number PB-205. We need sixty thousand pieces.	中号纸袋，货号PB-205。我们需要六万个。	Túi giấy cỡ vừa, mã hàng PB-205. Chúng tôi cần sáu mươi nghìn chiếc.
+B	Sorry, did you say sixteen thousand or sixty thousand?	不好意思，您说的是六千还是六万？	Xin lỗi, chị nói mười sáu nghìn hay sáu mươi nghìn?
+A	Sixty thousand. Six, zero, zero, zero, zero.	六万，就是六后面四个零。	Sáu mươi nghìn. Sáu, không, không, không, không.
+B	Got it. When do you need them?	明白了。你们什么时候要货？	Rõ rồi. Khi nào chị cần hàng?
+A	We would appreciate delivery by the fifteenth of next month. Can you manage that?	希望下个月十五号之前交货。可以做到吗？	Chúng tôi mong được giao trước ngày 15 tháng sau. Anh làm kịp không?
+B	Yes, no problem. Let me repeat: PB-205, sixty thousand pieces, delivery by the fifteenth.	可以，没问题。我重复一下：PB-205，六万个，十五号前交货。	Được, không vấn đề gì. Tôi đọc lại nhé: PB-205, sáu mươi nghìn chiếc, giao trước ngày 15.
+K	We'd like to place an order for ...	我们想下一个……的订单。	Đặt hàng.
+K	Sorry, did you say ...?	不好意思，您说的是……？	Hỏi lại số liệu. Rất quan trọng với các cặp số dễ nhầm như 15/50, 16/60.
+K	We would appreciate delivery by ...	希望……之前交货。	Yêu cầu hạn giao hàng một cách lịch sự.
+K	Let me repeat: ...	我重复一下：……	Đọc lại đơn hàng để xác nhận.
+
+D	d09	4. Đặt hàng	Thay đổi đơn hàng	Bán hàng tốt hơn dự báo, cần tăng số lượng đơn đã đặt.	Lan – Nhân viên thu mua	Mr Chen – Quản lý bán hàng	m
+A	Mr Chen, I'm calling about order PO-2417. We need to make a change.	陈经理，我打电话是关于PO-2417订单的，我们需要做一点修改。	Anh Chen, tôi gọi về đơn hàng PO-2417. Chúng tôi cần thay đổi một chút.
+B	Sure. What would you like to change?	好的。您想改什么？	Vâng. Chị muốn thay đổi gì?
+A	Sales are better than forecast, so we'd like to increase the quantity to seventy-five thousand.	销量比预测的好，所以我们想把数量增加到七万五千个。	Bán hàng tốt hơn dự báo nên chúng tôi muốn tăng số lượng lên bảy mươi lăm nghìn.
+B	I'll need to check with our production team. Is the delivery date the same?	我需要跟生产部确认一下。交货日期不变吗？	Tôi cần kiểm tra với bộ phận sản xuất. Ngày giao hàng vẫn như cũ chứ?
+A	Ideally, yes. But we could accept a split shipment if necessary.	最好不变。不过如果有必要，我们也可以接受分批发货。	Tốt nhất là giữ nguyên. Nhưng nếu cần, chúng tôi có thể nhận giao hàng nhiều đợt.
+B	That helps. I'll get back to you by tomorrow morning.	这样好办多了。我明天上午之前回复您。	Vậy thì dễ hơn. Tôi sẽ trả lời chị trước sáng mai.
+A	Thank you. Please send me a revised order confirmation.	谢谢。请给我发一份修改后的订单确认书。	Cảm ơn anh. Nhờ anh gửi tôi xác nhận đơn hàng đã sửa.
+K	I'm calling about order number ...	我打电话是关于……订单的。	Nêu ngay lý do gọi kèm số đơn hàng.
+K	We'd like to increase the quantity to ...	我们想把数量增加到……	Tăng số lượng (giảm thì dùng "reduce").
+K	split shipment	分批发货	Giao hàng nhiều đợt (giao từng phần).
+K	I'll get back to you by ...	我……之前回复您。	Hẹn thời hạn trả lời cụ thể.
+
+D	d10	5. Vận chuyển & XNK	Đặt chỗ tàu với forwarder	Đặt container 40 feet từ Quảng Châu về TP.HCM.	Lan – Điều phối logistics	Linda – Nhân viên forwarder	f
+A	Hi Linda. I'd like to book a forty-foot high cube container from Guangzhou to Ho Chi Minh City.	你好，Linda。我想订一个从广州到胡志明市的四十尺高柜。	Chào Linda. Tôi muốn đặt một container 40 feet cao (40HC) từ Quảng Châu về TP.HCM.
+B	Sure. When will the cargo be ready?	好的。货什么时候能准备好？	Vâng. Khi nào hàng sẵn sàng ạ?
+A	On the fifth. What's the next available vessel?	五号。下一班船是什么时候？	Ngày mùng 5. Chuyến tàu gần nhất là khi nào?
+B	There's a vessel leaving on the eighth. The ETA in Ho Chi Minh City is the twelfth.	八号有一班船，预计十二号到胡志明市。	Có một chuyến tàu chạy ngày 8. Dự kiến đến TP.HCM ngày 12.
+A	Great. What's the freight rate?	太好了。运费是多少？	Tốt quá. Cước bao nhiêu?
+B	Six hundred and fifty dollars per container, plus local charges.	每个柜六百五十美元，另加本地费用。	650 đô một container, chưa gồm phụ phí địa phương.
+A	OK, please go ahead with the booking. When is the cut-off time?	好的，请帮我订舱。截关时间是什么时候？	Được, chị đặt chỗ giúp tôi nhé. Giờ cắt máng là khi nào?
+B	The cut-off is five p.m. on the sixth. I'll send you the booking confirmation shortly.	截关时间是六号下午五点。我马上把订舱确认书发给您。	Cắt máng lúc 5 giờ chiều ngày 6. Tôi sẽ gửi chị xác nhận đặt chỗ ngay.
+K	I'd like to book a forty-foot high cube container.	我想订一个四十尺高柜。	Đặt chỗ container 40HC.
+K	What's the next available vessel?	下一班船是什么时候？	Hỏi chuyến tàu gần nhất còn chỗ.
+K	ETA / ETD	预计到港时间 / 预计开船时间	Thời gian dự kiến tàu đến / tàu chạy.
+K	cut-off time	截关时间	Hạn cuối hàng vào cảng và chốt chứng từ. Trễ là rớt tàu.
+
+D	d11	5. Vận chuyển & XNK	Đóng gói và đóng container	Thống nhất quy cách đóng gói, ký mã hiệu và ảnh đóng hàng.	Lan – Điều phối logistics	Mr Chen – Quản lý bán hàng	m
+A	Mr Chen, how will the bags be packed?	陈经理，纸袋怎么包装？	Anh Chen, túi sẽ được đóng gói thế nào?
+B	Five hundred bags per carton, and forty cartons on each pallet.	每箱五百个，每个托盘放四十箱。	500 túi mỗi thùng, mỗi pallet 40 thùng.
+A	Good. Please make sure the pallets are wrapped in plastic film.	很好。请确保托盘都用塑料膜缠好。	Tốt. Nhờ anh đảm bảo các pallet được quấn màng nhựa.
+B	Of course. What shipping marks do you need on the cartons?	当然。纸箱上需要什么唛头？	Tất nhiên. Chị cần ký mã hiệu gì trên thùng?
+A	Our company name, the PO number, the carton number, and "Keep dry".	我们的公司名称、订单号、箱号和"防潮"标志。	Tên công ty, số PO, số thùng và dấu "Tránh ẩm".
+B	Noted. We'll send you photos after loading the container.	好的。装柜以后我们会把照片发给您。	Đã ghi nhận. Đóng container xong chúng tôi sẽ gửi ảnh cho chị.
+A	Thanks. Please also send me the container and seal numbers.	谢谢。也请把柜号和封条号发给我。	Cảm ơn anh. Nhờ anh gửi cả số container và số chì niêm phong.
+K	... per carton / on each pallet	每箱…… / 每个托盘……	Nói quy cách đóng gói.
+K	Please make sure ...	请确保……	Nhắc yêu cầu bắt buộc một cách lịch sự.
+K	shipping marks	唛头	Ký mã hiệu in trên thùng hàng.
+K	seal number	封条号	Số chì (niêm phong) của container.
+
+D	d12	5. Vận chuyển & XNK	Kiểm tra chứng từ	Phát hiện lỗi trên bản nháp vận đơn và chênh lệch với phiếu đóng gói.	Lan – Điều phối logistics	Linda – Nhân viên forwarder	f
+A	Hi Linda. I've checked the draft bill of lading, and there's a mistake.	你好Linda，我检查了提单草稿，有一个错误。	Chào Linda. Tôi đã kiểm tra bản nháp vận đơn và thấy có lỗi.
+B	Oh, sorry about that. What's wrong?	哦，不好意思。哪里有问题？	Ôi, xin lỗi chị. Sai chỗ nào vậy?
+A	The consignee should be Minh An Trading, not Minh Anh Trading.	收货人应该是Minh An Trading，不是Minh Anh Trading。	Người nhận hàng phải là Minh An Trading, không phải Minh Anh Trading.
+B	I see. I'll correct it right away. Anything else?	明白了，我马上改。还有别的吗？	Tôi hiểu rồi. Tôi sửa ngay. Còn gì nữa không chị?
+A	Yes. The gross weight on the B/L doesn't match the packing list.	有，提单上的毛重和装箱单不一致。	Có. Trọng lượng cả bì trên vận đơn không khớp với phiếu đóng gói.
+B	Let me check with the shipper and send you a revised draft.	我跟发货人核对一下，再给您发修改后的草稿。	Để tôi kiểm tra với người gửi hàng rồi gửi chị bản nháp đã sửa.
+A	Thanks. Please also remind them that we need a Form E certificate of origin.	谢谢。也请提醒他们，我们需要E表原产地证。	Cảm ơn chị. Nhắc họ giúp tôi là chúng tôi cần C/O form E.
+B	No problem. All the documents will be ready before the vessel arrives.	没问题。船到港之前，所有单据都会准备好。	Không vấn đề gì. Mọi chứng từ sẽ sẵn sàng trước khi tàu đến.
+K	There's a mistake in ...	……有一个错误。	Báo lỗi trên chứng từ.
+K	... doesn't match ...	……和……不一致。	Hai chứng từ không khớp nhau (sai lệch chứng từ, discrepancy).
+K	revised draft	修改后的草稿	Bản nháp đã sửa. Luôn kiểm tra lại bản sửa trước khi duyệt.
+K	Form E certificate of origin	E表原产地证	C/O mẫu E, dùng để hưởng thuế ưu đãi ASEAN – Trung Quốc (ACFTA).
+
+D	d13	5. Vận chuyển & XNK	Thông quan: hàng bị kiểm hóa	Nhân viên đại lý hải quan báo lô hàng bị chọn kiểm tra thực tế.	Lan – Điều phối logistics	Mr Long – Đại lý hải quan	m
+B	Lan, the shipment has been selected for physical inspection.	阿兰，这批货被海关抽中查验了。	Lan ơi, lô hàng bị chọn kiểm hóa thực tế rồi.
+A	Oh no. Is there a problem with the documents?	哎呀。是单据有问题吗？	Ôi. Chứng từ có vấn đề gì à?
+B	Not really. It's a random check, but customs want to confirm the HS code.	不是，是随机抽查，但海关想确认一下HS编码。	Không hẳn. Kiểm tra ngẫu nhiên thôi, nhưng hải quan muốn xác nhận mã HS.
+A	We declared them as paper bags, HS code forty-eight nineteen.	我们申报的是纸袋，HS编码是4819。	Chúng ta khai là túi giấy, mã HS 4819.
+B	That should be fine. Can you send me the product specifications and some photos?	应该没问题。您能把产品规格和照片发给我吗？	Chắc là ổn. Chị gửi tôi thông số sản phẩm và vài tấm ảnh được không?
+A	Sure, I'll email them now. How long will the inspection take?	好的，我现在就发邮件。查验需要多长时间？	Được, tôi gửi email ngay. Kiểm hóa mất bao lâu?
+B	Usually one or two days. I'll let you know as soon as the goods are released.	一般一到两天。货物一放行我就通知您。	Thường một đến hai ngày. Hàng được thông quan là tôi báo chị ngay.
+K	physical inspection	查验	Kiểm hóa thực tế (luồng đỏ).
+K	HS code	HS编码	Mã phân loại hàng hóa, quyết định thuế suất.
+K	We declared them as ...	我们申报的是……	Chúng tôi khai báo hàng là…
+K	as soon as the goods are released	货物一放行	Ngay khi hàng được thông quan (giải phóng hàng).
+
+D	d14	6. Sự cố & khiếu nại	Hàng giao trễ	Tàu trễ vì bão, cửa hàng sắp hết hàng; thương lượng giải pháp tạm thời.	Lan – Nhân viên thu mua	Mr Chen – Quản lý bán hàng	m
+A	Mr Chen, our goods were supposed to arrive yesterday. What's happening?	陈经理，我们的货本来应该昨天到，怎么回事？	Anh Chen, hàng của chúng tôi đáng lẽ đến từ hôm qua. Có chuyện gì vậy?
+B	I'm very sorry. The vessel was delayed because of a typhoon.	非常抱歉。因为台风，船延误了。	Tôi rất xin lỗi. Tàu bị trễ vì bão.
+A	I understand, but our stores are running out of stock.	我理解，但我们的门店快缺货了。	Tôi hiểu, nhưng cửa hàng của chúng tôi sắp hết hàng.
+B	The new ETA is this Friday.	新的预计到港时间是这周五。	Thời gian dự kiến đến mới là thứ Sáu này.
+A	That's too late for us. Could you send five thousand bags by air as a temporary solution?	这对我们来说太晚了。能先空运五千个作为临时解决办法吗？	Như vậy quá trễ với chúng tôi. Anh gửi trước năm nghìn túi bằng đường hàng không làm giải pháp tạm thời được không?
+B	Let me see... Yes, we can do that, and we'll pay half of the air freight.	我看看……可以，空运费我们承担一半。	Để tôi xem… Được, chúng tôi làm được, và sẽ chịu một nửa cước hàng không.
+A	Thank you. Please keep me updated every day until the vessel arrives.	谢谢。船到之前，请每天告诉我最新情况。	Cảm ơn anh. Cho đến khi tàu đến, nhờ anh cập nhật cho tôi mỗi ngày.
+K	... were supposed to arrive ...	本来应该……到	"Đáng lẽ phải đến…": nêu cam kết bị lỡ.
+K	We're running out of stock.	我们快缺货了。	Sắp hết hàng. Nêu hậu quả để tạo sức ép hợp lý.
+K	as a temporary solution	作为临时解决办法	Như một giải pháp tạm thời.
+K	Please keep me updated.	请随时告诉我最新情况。	Nhờ cập nhật tình hình thường xuyên.
+
+D	d15	6. Sự cố & khiếu nại	Khiếu nại hàng hỏng	Một phần túi bị rách, thùng bị ướt; yêu cầu bù hàng.	Lan – Nhân viên thu mua	Mr Chen – Quản lý bán hàng	m
+A	Mr Chen, I'm afraid there's a problem with our last shipment.	陈经理，恐怕我们上一批货有问题。	Anh Chen, e là lô hàng vừa rồi có vấn đề.
+B	I'm sorry to hear that. Could you tell me exactly what happened?	听到这个我很抱歉。能具体说说发生了什么吗？	Tôi rất tiếc khi nghe vậy. Chị nói cụ thể chuyện gì đã xảy ra được không?
+A	About eight percent of the bags are torn, and some cartons were wet.	大约百分之八的纸袋破了，还有一些纸箱是湿的。	Khoảng 8% túi bị rách, và một số thùng bị ướt.
+B	I realize this must be frustrating for you. Could you send us some photos?	我能理解这一定让您很困扰。您能发一些照片给我们吗？	Tôi hiểu chuyện này chắc làm chị rất khó chịu. Chị gửi cho chúng tôi vài tấm ảnh được không?
+A	I've already emailed them. We expect you to replace the damaged goods.	我已经发邮件了。我们希望你们更换损坏的货物。	Tôi đã gửi email rồi. Chúng tôi yêu cầu bên anh thay số hàng bị hỏng.
+B	Of course. We'll send replacements with the next shipment at no extra cost.	当然。我们会在下一批货里免费补发。	Tất nhiên. Chúng tôi sẽ gửi hàng thay thế cùng lô sau, không tính thêm phí.
+A	Thank you. Please also check your packing process so it doesn't happen again.	谢谢。也请检查一下你们的包装流程，以免再次发生。	Cảm ơn anh. Nhờ anh kiểm tra lại quy trình đóng gói để không lặp lại.
+B	Absolutely. As a sign of goodwill, we'll also give you two percent off the next order.	一定。为表诚意，下一个订单我们再给您百分之二的折扣。	Chắc chắn rồi. Để thể hiện thiện chí, chúng tôi giảm thêm 2% cho đơn hàng sau.
+K	I'm afraid there's a problem with ...	恐怕……有问题。	Mở đầu khiếu nại lịch sự.
+K	I'm sorry to hear that.	听到这个我很抱歉。	Thể hiện đồng cảm trước khi xử lý vấn đề.
+K	We expect you to replace ...	我们希望你们更换……	Nêu rõ yêu cầu khắc phục.
+K	As a sign of goodwill, ...	为表诚意，……	Cử chỉ thiện chí để giữ quan hệ lâu dài.
+
+D	d16	7. Thanh toán	Thanh toán và điện giao hàng	Hàng đã đi; thanh toán phần còn lại để nhà cung cấp làm điện giao hàng.	Lan – Nhân viên thu mua	Mr Chen – Quản lý bán hàng	m
+B	Lan, the goods have been shipped. Here's the commercial invoice for the balance.	阿兰，货已经发出了。这是余款的商业发票。	Lan ơi, hàng đã xuất rồi. Đây là hóa đơn thương mại cho phần tiền còn lại.
+A	Thanks. Could you send me a copy of the bill of lading as well?	谢谢。您也能把提单副本发给我吗？	Cảm ơn anh. Anh gửi tôi cả bản sao vận đơn được không?
+B	Sure, I've just attached it. When can you make the payment?	当然，我刚刚附上了。你们什么时候能付款？	Được, tôi vừa đính kèm. Khi nào bên chị thanh toán được?
+A	Our finance team will pay by T/T within three working days.	我们财务部会在三个工作日内电汇付款。	Phòng tài chính sẽ chuyển khoản (T/T) trong vòng ba ngày làm việc.
+B	Great. Please send us the bank slip once it's done.	太好了。付款后请把银行水单发给我们。	Tốt quá. Chuyển xong nhờ chị gửi chúng tôi chứng từ chuyển tiền.
+A	Will do. Then you'll arrange the telex release, right?	好的。然后你们就安排电放，对吧？	Chắc chắn rồi. Sau đó bên anh làm điện giao hàng, phải không?
+B	Yes. We'll arrange it as soon as we receive the money.	是的，收到货款后我们马上安排。	Đúng. Nhận được tiền là chúng tôi làm ngay.
+K	the balance	余款	Phần tiền còn lại sau khi đã cọc.
+K	pay by T/T	电汇付款	Thanh toán bằng chuyển tiền điện (telegraphic transfer).
+K	bank slip	银行水单	Chứng từ chuyển tiền do ngân hàng cấp.
+K	telex release	电放	Điện giao hàng: nhận hàng không cần vận đơn gốc.
+
+D	d17	8. Họp & thuyết trình	Báo cáo KPI trong họp nội bộ	Báo cáo tỷ lệ giao hàng đúng hạn đủ số (OTIF) và tiết kiệm chi phí với quản lý.	Lan – Nhân viên thu mua	Mr Nam – Trưởng phòng	m
+B	Lan, could you give us an update on supplier performance this month?	阿兰，你能给我们汇报一下这个月的供应商表现吗？	Lan, em cập nhật cho mọi người tình hình nhà cung cấp tháng này nhé?
+A	Sure. Our OTIF rate went up from eighty-eight to ninety-four percent.	好的。我们的准时足量交货率从百分之八十八上升到了百分之九十四。	Vâng. Tỷ lệ OTIF của chúng ta tăng từ 88% lên 94%.
+B	That's great progress. What made the difference?	进步很大。是什么带来了变化？	Tiến bộ tốt đấy. Điều gì tạo nên thay đổi?
+A	We started weekly calls with our top five suppliers.	我们开始和前五大供应商每周开电话会议。	Bọn em bắt đầu họp điện thoại hằng tuần với 5 nhà cung cấp lớn nhất.
+B	Good. And what about costs?	很好。成本方面呢？	Tốt. Còn chi phí thì sao?
+A	We saved about six percent on packaging by signing a one-year contract.	通过签一年的合同，我们在包装上节省了大约百分之六。	Nhờ ký hợp đồng một năm, mình tiết kiệm khoảng 6% chi phí bao bì.
+B	Excellent. What's the main risk for next month?	非常好。下个月的主要风险是什么？	Xuất sắc. Rủi ro chính của tháng sau là gì?
+A	Freight rates are rising, so I suggest we book containers two weeks earlier.	运费在上涨，所以我建议我们提前两周订舱。	Cước vận tải đang tăng, nên em đề xuất mình đặt container sớm hơn hai tuần.
+K	... went up from ... to ...	从……上升到……	Mô tả số liệu tăng (giảm thì dùng "went down / fell").
+K	What made the difference?	是什么带来了变化？	Hỏi nguyên nhân của kết quả.
+K	We saved about ...% on ...	我们在……上节省了大约……	Báo cáo khoản tiết kiệm chi phí (cost saving).
+K	I suggest we ...	我建议我们……	Đề xuất hành động tiếp theo. Báo cáo tốt luôn kết thúc bằng đề xuất.
+
+D	d18	8. Họp & thuyết trình	Thuyết trình ngắn và trả lời câu hỏi	Trình bày kết quả chọn nhà cung cấp mới trước ban giám đốc.	Lan – Người thuyết trình	Giám đốc – Người nghe	m
+A	Good morning, everyone. Thank you for coming.	大家早上好，谢谢各位的到来。	Chào buổi sáng mọi người. Cảm ơn mọi người đã đến.
+A	Today I'd like to talk about our new packaging suppliers.	今天我想谈一谈我们的新包装供应商。	Hôm nay tôi muốn nói về các nhà cung cấp bao bì mới của chúng ta.
+A	I've divided my talk into three parts: cost, quality, and delivery.	我的报告分为三个部分：成本、质量和交货。	Bài nói của tôi gồm ba phần: chi phí, chất lượng và giao hàng.
+A	Let's start with cost. As you can see on this chart, prices fell by eight percent.	我们先从成本说起。从这张图可以看到，价格下降了百分之八。	Bắt đầu với chi phí. Như mọi người thấy trên biểu đồ, giá giảm 8%.
+A	Moving on to quality, the defect rate is now below one percent.	接下来说质量，现在的次品率低于百分之一。	Chuyển sang chất lượng, tỷ lệ lỗi hiện dưới 1%.
+A	To sum up, the new suppliers are cheaper and more reliable.	总结一下，新供应商更便宜，也更可靠。	Tóm lại, các nhà cung cấp mới rẻ hơn và đáng tin cậy hơn.
+B	Thank you, Lan. How do you plan to manage the risk of delays?	谢谢阿兰。你打算怎么管理延误的风险？	Cảm ơn Lan. Em định quản lý rủi ro giao trễ thế nào?
+A	That's a good question. We'll keep two weeks of safety stock in our warehouse.	这是个好问题。我们会在仓库里保留两周的安全库存。	Câu hỏi hay ạ. Chúng ta sẽ giữ lượng tồn kho an toàn đủ hai tuần trong kho.
+K	Today I'd like to talk about ...	今天我想谈一谈……	Giới thiệu chủ đề bài nói.
+K	I've divided my talk into three parts.	我的报告分为三个部分。	Nêu bố cục giúp người nghe dễ theo dõi.
+K	Moving on to ...	接下来说……	Chuyển ý (từ dẫn dắt, signposting).
+K	To sum up, ...	总结一下，……	Kết luận.
+K	That's a good question.	这是个好问题。	Mở đầu khi trả lời câu hỏi, giúp có thời gian suy nghĩ.

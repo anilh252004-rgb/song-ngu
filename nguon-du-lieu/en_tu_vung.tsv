@@ -211,3 +211,69 @@ damaged	adj	bị hư hỏng	Thu mua & Logistics
 urgent	adj	khẩn cấp	Thu mua & Logistics
 follow up	phr v	theo dõi, nhắc lại	Thu mua & Logistics
 in advance	phr	trước, sớm	Thu mua & Logistics
+consignee	n	người nhận hàng	XNK – Vận tải & chứng từ
+shipper	n	người gửi hàng	XNK – Vận tải & chứng từ
+notify party	n	bên được thông báo khi hàng đến	XNK – Vận tải & chứng từ
+liner	n	tàu chợ (chạy tuyến và lịch cố định)	XNK – Vận tải & chứng từ
+tramp ship	n	tàu chạy rông (không theo lịch cố định)	XNK – Vận tải & chứng từ
+charter	v	thuê tàu	XNK – Vận tải & chứng từ
+bulk cargo	n	hàng rời	XNK – Vận tải & chứng từ
+general cargo	n	hàng bách hóa (đóng thùng, bao, kiện)	XNK – Vận tải & chứng từ
+stowage	n	việc xếp hàng trong tàu hoặc container	XNK – Vận tải & chứng từ
+cargo hold	n	hầm hàng	XNK – Vận tải & chứng từ
+berth	n	cầu tàu, bến neo đậu	XNK – Vận tải & chứng từ
+port congestion	n	ùn tắc cảng	XNK – Vận tải & chứng từ
+demurrage	n	phí lưu container tại cảng quá hạn	XNK – Vận tải & chứng từ
+detention	n	phí lưu container ngoài cảng quá hạn	XNK – Vận tải & chứng từ
+shipping marks	n	ký mã hiệu hàng hóa	XNK – Vận tải & chứng từ
+pallet	n	pallet, tấm kê hàng	XNK – Vận tải & chứng từ
+forklift	n	xe nâng	XNK – Vận tải & chứng từ
+crane	n	cần cẩu	XNK – Vận tải & chứng từ
+seal number	n	số chì niêm phong container	XNK – Vận tải & chứng từ
+clean bill of lading	n	vận đơn sạch	XNK – Vận tải & chứng từ
+claused bill of lading	n	vận đơn không sạch (có ghi chú hàng lỗi)	XNK – Vận tải & chứng từ
+telex release	n	điện giao hàng (nhận hàng không cần vận đơn gốc)	XNK – Vận tải & chứng từ
+commercial invoice	n	hóa đơn thương mại	XNK – Vận tải & chứng từ
+proforma invoice	n	hóa đơn chiếu lệ	XNK – Vận tải & chứng từ
+letter of credit	n	thư tín dụng (L/C)	XNK – Vận tải & chứng từ
+consignment	n	lô hàng (gửi đi)	XNK – Vận tải & chứng từ
+cut-off time	n	giờ cắt máng (hạn chót hàng và chứng từ)	XNK – Vận tải & chứng từ
+booking confirmation	n	xác nhận đặt chỗ (booking)	XNK – Vận tải & chứng từ
+HS code	n	mã HS (mã phân loại hàng hóa)	XNK – Vận tải & chứng từ
+physical inspection	n	kiểm hóa thực tế	XNK – Vận tải & chứng từ
+Incoterms	n	điều kiện thương mại quốc tế	XNK – Vận tải & chứng từ
+FOB	abbr	giao hàng lên tàu (Free On Board)	XNK – Vận tải & chứng từ
+CIF	abbr	tiền hàng, bảo hiểm và cước (Cost, Insurance and Freight)	XNK – Vận tải & chứng từ
+agenda	n	chương trình họp	Đàm phán & bán hàng
+objective	n	mục tiêu	Đàm phán & bán hàng
+priority	n	ưu tiên	Đàm phán & bán hàng
+proposal	n	đề xuất	Đàm phán & bán hàng
+counterproposal	n	đề xuất ngược lại (phản đề xuất)	Đàm phán & bán hàng
+concession	n	sự nhượng bộ	Đàm phán & bán hàng
+compromise	n, v	(sự) thỏa hiệp	Đàm phán & bán hàng
+deadlock	n	bế tắc	Đàm phán & bán hàng
+win-win	adj	đôi bên cùng có lợi	Đàm phán & bán hàng
+bottom line	n	mức giới hạn cuối cùng; điểm mấu chốt	Đàm phán & bán hàng
+alternative	n	phương án thay thế	Đàm phán & bán hàng
+terms and conditions	n	điều khoản và điều kiện	Đàm phán & bán hàng
+frame contract	n	hợp đồng khung	Đàm phán & bán hàng
+call-off order	n	đơn hàng gọi theo hợp đồng khung	Đàm phán & bán hàng
+tender	n	hồ sơ dự thầu; cuộc đấu thầu	Đàm phán & bán hàng
+request for proposal	n	yêu cầu đề xuất (RFP)	Đàm phán & bán hàng
+trade fair	n	hội chợ thương mại	Đàm phán & bán hàng
+catalogue	n	catalogue, danh mục sản phẩm	Đàm phán & bán hàng
+price list	n	bảng giá	Đàm phán & bán hàng
+unit price	n	đơn giá	Đàm phán & bán hàng
+volume discount	n	chiết khấu theo số lượng	Đàm phán & bán hàng
+complaint	n	lời khiếu nại, phàn nàn	Đàm phán & bán hàng
+compensation	n	khoản bồi thường	Đàm phán & bán hàng
+reimburse	v	hoàn trả (chi phí)	Đàm phán & bán hàng
+replacement	n	hàng thay thế; sự thay thế	Đàm phán & bán hàng
+goodwill	n	thiện chí	Đàm phán & bán hàng
+liaise	v	phối hợp, liên lạc (với)	Đàm phán & bán hàng
+key account	n	khách hàng lớn, khách hàng trọng điểm	Đàm phán & bán hàng
+commitment	n	sự cam kết	Đàm phán & bán hàng
+summarize	v	tóm tắt	Đàm phán & bán hàng
+clarify	v	làm rõ	Đàm phán & bán hàng
+reasonable	adj	hợp lý	Đàm phán & bán hàng
+It's a deal	phr	Chốt! Đồng ý!	Đàm phán & bán hàng

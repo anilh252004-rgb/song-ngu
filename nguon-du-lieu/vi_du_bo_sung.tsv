@@ -88,3 +88,86 @@ zh	装箱单	装箱单上有每个箱子的重量。	Trên phiếu đóng gói c
 zh	原产地证	我们需要原产地证。	Chúng tôi cần giấy chứng nhận xuất xứ.
 zh	关税	这个产品的关税是多少？	Thuế quan của sản phẩm này là bao nhiêu?
 zh	退货	质量有问题，我们要退货。	Chất lượng có vấn đề, chúng tôi muốn trả hàng.
+en	consignee	The consignee on the bill of lading must match the L/C.	Người nhận hàng trên vận đơn phải khớp với L/C.
+en	shipper	The shipper must deliver the goods to the port before the cut-off time.	Người gửi hàng phải đưa hàng ra cảng trước giờ cắt máng.
+en	notify party	Please add our customs broker as the notify party.	Vui lòng thêm đại lý hải quan của chúng tôi làm bên nhận thông báo.
+en	liner	Liners sail on fixed routes and fixed schedules.	Tàu chợ chạy theo tuyến và lịch cố định.
+en	tramp ship	A tramp ship goes wherever there is cargo to carry.	Tàu chạy rông đi bất cứ đâu có hàng để chở.
+en	charter	The company chartered a ship to carry rice to Africa.	Công ty thuê một con tàu để chở gạo sang châu Phi.
+en	bulk cargo	Coal and grain are usually shipped as bulk cargo.	Than và ngũ cốc thường được chở dưới dạng hàng rời.
+en	general cargo	General cargo is packed in cartons, bags or crates.	Hàng bách hóa được đóng trong thùng, bao hoặc kiện gỗ.
+en	stowage	Good stowage keeps heavy cargo at the bottom.	Xếp hàng đúng cách sẽ để hàng nặng ở dưới cùng.
+en	cargo hold	The cartons were loaded into the cargo hold.	Các thùng hàng được xếp vào hầm hàng.
+en	berth	The vessel is waiting for a free berth.	Con tàu đang chờ cầu tàu trống.
+en	port congestion	Port congestion delayed our shipment by four days.	Ùn tắc cảng làm lô hàng của chúng tôi trễ bốn ngày.
+en	demurrage	We paid demurrage because the container stayed at the port too long.	Chúng tôi phải trả phí lưu container vì container nằm ở cảng quá lâu.
+en	detention	Return the empty container quickly to avoid detention charges.	Trả vỏ container sớm để tránh phí lưu container ngoài cảng.
+en	shipping marks	The shipping marks must show the PO number.	Ký mã hiệu phải ghi số đơn đặt hàng.
+en	pallet	Each pallet holds forty cartons.	Mỗi pallet chứa bốn mươi thùng.
+en	forklift	The warehouse uses forklifts to move pallets.	Kho dùng xe nâng để di chuyển pallet.
+en	crane	The crane lifted the container onto the ship.	Cần cẩu nhấc container lên tàu.
+en	seal number	Please send the container and seal numbers after loading.	Vui lòng gửi số container và số chì sau khi đóng hàng.
+en	clean bill of lading	The bank only accepts a clean bill of lading.	Ngân hàng chỉ chấp nhận vận đơn sạch.
+en	claused bill of lading	A claused bill of lading shows that some cartons were damaged.	Vận đơn không sạch cho thấy một số thùng hàng bị hư hỏng.
+en	telex release	After payment, the shipper arranged a telex release.	Sau khi thanh toán, người gửi hàng đã làm điện giao hàng.
+en	commercial invoice	The commercial invoice shows the price of the goods.	Hóa đơn thương mại thể hiện giá trị hàng hóa.
+en	proforma invoice	We need a proforma invoice to pay the deposit.	Chúng tôi cần hóa đơn chiếu lệ để thanh toán tiền cọc.
+en	letter of credit	Our bank opened a letter of credit for the supplier.	Ngân hàng của chúng tôi đã mở thư tín dụng cho nhà cung cấp.
+en	consignment	The consignment arrived in good condition.	Lô hàng đến nơi trong tình trạng tốt.
+en	cut-off time	If we miss the cut-off time, the container will miss the vessel.	Nếu trễ giờ cắt máng, container sẽ lỡ tàu.
+en	booking confirmation	The forwarder sent the booking confirmation this morning.	Forwarder đã gửi xác nhận đặt chỗ sáng nay.
+en	HS code	The import duty depends on the HS code.	Thuế nhập khẩu phụ thuộc vào mã HS.
+en	physical inspection	Customs selected our shipment for physical inspection.	Hải quan chọn lô hàng của chúng tôi để kiểm hóa thực tế.
+en	Incoterms	Incoterms explain who pays for transport and insurance.	Incoterms quy định ai trả cước vận chuyển và bảo hiểm.
+en	FOB	Under FOB, the buyer books the vessel.	Theo điều kiện FOB, người mua đặt tàu.
+en	CIF	Under CIF, the seller pays for insurance and freight.	Theo điều kiện CIF, người bán trả phí bảo hiểm và cước vận chuyển.
+en	agenda	Let's agree on the agenda before we start.	Hãy thống nhất chương trình họp trước khi bắt đầu.
+en	objective	Our main objective is a lower unit price.	Mục tiêu chính của chúng tôi là đơn giá thấp hơn.
+en	priority	On-time delivery is our top priority.	Giao hàng đúng hạn là ưu tiên hàng đầu của chúng tôi.
+en	proposal	Thank you for your proposal. We will study it carefully.	Cảm ơn đề xuất của anh. Chúng tôi sẽ xem xét kỹ.
+en	counterproposal	The supplier rejected our offer and made a counterproposal.	Nhà cung cấp từ chối đề nghị của chúng tôi và đưa ra đề xuất ngược lại.
+en	concession	We made a concession on payment terms.	Chúng tôi đã nhượng bộ về điều khoản thanh toán.
+en	compromise	Both sides had to compromise to reach an agreement.	Cả hai bên đều phải thỏa hiệp để đạt được thỏa thuận.
+en	deadlock	The talks reached a deadlock over the price.	Cuộc đàm phán rơi vào bế tắc vì giá.
+en	win-win	We are looking for a win-win solution.	Chúng tôi đang tìm một giải pháp đôi bên cùng có lợi.
+en	bottom line	Our bottom line is eleven cents per piece.	Mức giới hạn cuối cùng của chúng tôi là 11 cent một chiếc.
+en	alternative	A split shipment is a good alternative.	Giao hàng nhiều đợt là một phương án thay thế tốt.
+en	terms and conditions	Please read the terms and conditions before signing.	Vui lòng đọc các điều khoản và điều kiện trước khi ký.
+en	frame contract	We signed a one-year frame contract with the supplier.	Chúng tôi đã ký hợp đồng khung một năm với nhà cung cấp.
+en	call-off order	We place a call-off order every month.	Mỗi tháng chúng tôi đặt một đơn hàng theo hợp đồng khung.
+en	tender	Five companies submitted a tender for the project.	Năm công ty đã nộp hồ sơ dự thầu cho dự án.
+en	request for proposal	We sent a request for proposal to three logistics companies.	Chúng tôi gửi yêu cầu đề xuất cho ba công ty logistics.
+en	trade fair	We met this supplier at a trade fair in Guangzhou.	Chúng tôi gặp nhà cung cấp này ở một hội chợ thương mại tại Quảng Châu.
+en	catalogue	Could you send me your latest catalogue?	Anh gửi tôi catalogue mới nhất được không?
+en	price list	The new price list starts in January.	Bảng giá mới áp dụng từ tháng Một.
+en	unit price	The unit price is twelve cents.	Đơn giá là 12 cent.
+en	volume discount	If we order more, can we get a volume discount?	Nếu chúng tôi đặt nhiều hơn thì có được chiết khấu theo số lượng không?
+en	complaint	We received a complaint about damaged cartons.	Chúng tôi nhận được khiếu nại về thùng hàng bị hỏng.
+en	compensation	The supplier offered compensation for the delay.	Nhà cung cấp đề nghị bồi thường cho việc giao trễ.
+en	reimburse	We will reimburse you for the extra freight cost.	Chúng tôi sẽ hoàn trả anh khoản cước phát sinh.
+en	replacement	The replacement will arrive next week.	Hàng thay thế sẽ đến vào tuần sau.
+en	goodwill	As a sign of goodwill, they gave us a two percent discount.	Để thể hiện thiện chí, họ giảm cho chúng tôi 2%.
+en	liaise	I liaise with the warehouse team every day.	Ngày nào tôi cũng phối hợp với đội kho.
+en	key account	She manages our key account in Japan.	Cô ấy quản lý khách hàng trọng điểm của chúng tôi ở Nhật.
+en	commitment	Thank you for your commitment to quality.	Cảm ơn sự cam kết về chất lượng của anh.
+en	summarize	Let me summarize what we have agreed.	Để tôi tóm tắt những gì chúng ta đã thống nhất.
+en	clarify	Could you clarify the delivery terms?	Anh làm rõ điều khoản giao hàng được không?
+en	reasonable	Your offer sounds reasonable.	Đề nghị của anh nghe hợp lý.
+en	It's a deal	Thirty days and a two percent discount? It's a deal!	Ba mươi ngày và giảm 2%? Chốt!
+zh	订舱	我想订一个四十尺的柜，请帮我订舱。	Tôi muốn đặt một container 40 feet, nhờ anh đặt chỗ tàu giúp.
+zh	截关	截关时间是六号下午五点。	Giờ cắt máng là 5 giờ chiều ngày 6.
+zh	报关	货到港以后我们马上报关。	Hàng đến cảng là chúng tôi khai hải quan ngay.
+zh	查验	这批货被海关抽中查验了。	Lô hàng này bị hải quan chọn kiểm hóa.
+zh	放行	货物已经放行了。	Hàng đã được thông quan.
+zh	电放	收到货款后我们安排电放。	Nhận tiền hàng xong chúng tôi làm điện giao hàng.
+zh	毛重	提单上的毛重不对。	Trọng lượng cả bì trên vận đơn bị sai.
+zh	托盘	每个托盘放四十箱。	Mỗi pallet xếp bốn mươi thùng.
+zh	延误	因为台风，船延误了。	Vì bão nên tàu bị trễ.
+zh	缺货	我们的门店快缺货了。	Cửa hàng của chúng tôi sắp hết hàng.
+zh	信用证	银行已经开了信用证。	Ngân hàng đã mở thư tín dụng.
+zh	投诉	客户投诉纸箱破了。	Khách hàng khiếu nại thùng giấy bị rách.
+zh	赔偿	供应商同意赔偿损失。	Nhà cung cấp đồng ý bồi thường thiệt hại.
+zh	让步	双方都做了一些让步。	Cả hai bên đều nhượng bộ một chút.
+zh	成交	好，就这个价格，成交！	Được, giá này, chốt!
+zh	议程	我们先看一下今天的议程。	Chúng ta xem chương trình họp hôm nay trước.
+zh	余款	余款在发货前付清。	Phần tiền còn lại thanh toán hết trước khi giao hàng.
