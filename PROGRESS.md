@@ -2,6 +2,15 @@
 
 Ghi mới nhất ở trên cùng. Mỗi mục gồm: ngày, agent, việc đã làm, file thay đổi, cách kiểm tra, vấn đề còn lại.
 
+## 10/12/2026 – Antigravity (P1, việc 3)
+**Đã làm**
+- Viết `tools/kiem_tra_du_lieu.py` (Python thuần, chạy bằng `python tools/kiem_tra_du_lieu.py`): kiểm số cột và ô trống của mọi TSV, trùng từ, mọi từ Trung/Anh có ví dụ (soạn tay hoặc trong `data/data.js`), chữ Hán nào cũng có nghĩa Hán Việt và số âm khớp số chữ.
+- Chưa làm: 2 việc P1 còn lại (thử micro thật trên Edge/Chrome, máy tính + Android; rà giao diện 375px). Hai việc này cần thiết bị và micro thật.
+
+**Kiểm tra**
+- Chạy script: phát hiện 1 lỗi dữ liệu thật: `han_viet_chu.tsv` dòng 433 trùng hệt dòng 235 (件 – kiện – cái, kiện). Chưa sửa, chờ chủ dự án đồng ý.
+- Không sửa dữ liệu, không commit, không deploy.
+
 ## 10/12/2026 – Claude Code
 **Đã làm**
 - Tạo bộ file điều phối: AGENTS.md, ROADMAP.md, RESEARCH.md, TASKS.md, PROGRESS.md.

@@ -6,7 +6,7 @@ Mức ưu tiên: **P1** cao nhất, P3 thấp nhất. Việc ghi "rủi ro cao" 
 ## P1 – Kiểm thử những gì đã có
 - [ ] Thử chấm điểm phát âm (Luyện nói, Nhập vai) bằng micro thật trên Edge và Chrome, ở cả máy tính lẫn điện thoại Android. Ghi kết quả vào PROGRESS.md.
 - [ ] Rà giao diện trên màn hình 375px cho các trang: Hội thoại, Bài tập (Ghép thuật ngữ), Học qua hình ảnh.
-- [ ] Viết một script kiểm tra tự động (Python, không cần npm) cho `nguon-du-lieu/`: đúng số cột, không trùng từ, từ nào cũng có ví dụ, chữ Hán nào cũng có nghĩa Hán Việt. Chạy được bằng `python tools/kiem_tra_du_lieu.py`.
+- [x] Viết một script kiểm tra tự động (Python, không cần npm) cho `nguon-du-lieu/`: đúng số cột, không trùng từ, từ nào cũng có ví dụ, chữ Hán nào cũng có nghĩa Hán Việt. Chạy được bằng `python tools/kiem_tra_du_lieu.py`.
 
 ## P2 – Nội dung
 - [ ] Thêm 5 hội thoại mới: hậu mãi và bảo hành, kiểm kê kho, giao hàng trễ cho khách nội địa, báo cáo ESG, phỏng vấn xin việc vị trí Buyer. Nội dung tự viết.
