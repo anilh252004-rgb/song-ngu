@@ -167,6 +167,10 @@ const HVK_LABEL = {
   luuy: ["hvk-luuy", "💡 Lưu ý", ""],
   bay: ["hvk-bay", "⚠️ Bẫy Hán Việt", ""],
 };
+function charTilesHTML(w, py, style = "") { // thẻ từng chữ: chỉ chữ Hán + pinyin
+  const chars = [...w], syl = splitPy(py || "");
+  return `<div class="hv-tiles tone-on"${style ? ` style="${style}"` : ""}>${chars.map((c, i) => { const y = syl.length === chars.length ? syl[i] : ""; return `<div class="hv-tile"><span class="zh c${toneOf(y)}">${esc(c)}</span>${y ? `<span class="py p${toneOf(y)}">${esc(y)}</span>` : ""}</div>`; }).join("")}</div>`;
+}
 function hvBoxHTML(w, hv, vi, hvk, opts = {}) {
   const parts = hvParts(w, hv);
   if (!parts.some(p => p.am)) return "";
@@ -175,7 +179,7 @@ function hvBoxHTML(w, hv, vi, hvk, opts = {}) {
   const note = (hvk || [])[1] || (D.hvNotes || {})[w]?.[1] || tip;
   const formula = parts.map(p => `<b>${esc(p.am)}</b>${p.m ? ` <span class="muted">(${esc(p.m)})</span>` : ""}`).join(" + ");
   return `<div class="hv-box ${cls}">
-    <div class="hv-tiles">${parts.map(p => `<div class="hv-tile"><span class="zh">${esc(p.c)}</span><b>${esc(p.am)}</b><small>${esc(p.m)}</small></div>`).join("")}</div>
+    ${charTilesHTML(w, opts.py)}
     ${parts.length > 1 ? `<div class="hv-formula">${formula}${opts.hideMeaning ? "" : ` → <b class="hv-res">${esc(vi)}</b>`}</div>` : ""}
     <div class="hv-tag">${label}</div>${note ? `<div class="hv-note">${esc(note)}</div>` : ""}</div>`;
 }
@@ -344,7 +348,7 @@ ROUTES.study = p => {
     return (zh ? `<div class="word zh">${wordPyHTML(v.w, v.py)}</div><div class="pron">${pyHTML(v.py)}</div>`
       : `<div class="word">${esc(v.w)}</div><div class="pron">/${esc(v.ipa)}/ · <i>${esc(v.pos)}</i>${v.cefr ? ` · <span class="tag">${v.cefr}</span>` : ""}</div>`)
       + `<div class="meaning">${esc(v.vi)}</div>${zh && v.en ? `<div class="gloss">🇬🇧 ${esc(v.en)}</div>` : ""}
-      ${zh ? hvBoxHTML(v.w, v.hv, v.vi, v.hvk) : ""}<hr>${exHTML(v)}`;
+      ${zh ? hvBoxHTML(v.w, v.hv, v.vi, v.hvk, { py: v.py }) : ""}<hr>${exHTML(v)}`;
   }
   function draw() {
     cur = queue[0]; flipped = false;
@@ -820,12 +824,12 @@ function exHanViet() {
   box.innerHTML = `<p class="muted small" style="margin:0 0 10px;text-align:center">Nhìn nghĩa từng chữ Hán Việt, đoán nghĩa cả từ</p>
     <div style="text-align:center"><div class="zh tone-on" style="font-size:52px;line-height:1.2">${wordPyHTML(v.w, v.py)}</div>
     <div class="tone-on" style="font-size:18px">${pyHTML(v.py)} <button class="icon-btn sm" data-say="${esc(v.w)}" data-lang="zh">🔊</button></div></div>
-    <div class="hv-tiles" style="justify-content:center;margin:14px 0">${hvParts(v.w, v.hv).map(p => `<div class="hv-tile"><span class="zh">${esc(p.c)}</span><b>${esc(p.am)}</b><small>${esc(p.m)}</small></div>`).join("")}</div>
+    ${charTilesHTML(v.w, v.py, "justify-content:center;margin:14px 0")}
     <div class="hv-formula" style="text-align:center">${hvParts(v.w, v.hv).map(p => `<b>${esc(p.am)}</b>`).join(" + ")} → <b>?</b></div>
     <div class="choices">${opts.map((o, i) => `<button class="choice" data-i="${i}"><kbd>${i + 1}</kbd> ${esc(o.vi)}</button>`).join("")}</div>
     <div id="fb"></div>`;
   mcq(box, opts, o => o === v, ok => {
-    $("#fb").innerHTML = `<div class="feedback ${ok ? "ok" : "no"}">${ok ? "Đúng rồi! 🎉" : "Chưa đúng."}</div>${hvBoxHTML(v.w, v.hv, v.vi, v.hvk)}
+    $("#fb").innerHTML = `<div class="feedback ${ok ? "ok" : "no"}">${ok ? "Đúng rồi! 🎉" : "Chưa đúng."}</div>${hvBoxHTML(v.w, v.hv, v.vi, v.hvk, { py: v.py })}
       <div class="row" style="margin-top:10px"><span class="spacer"></span><button class="btn primary" id="nx">Từ tiếp →</button></div>`;
     nextBtn(exHanViet, "Từ tiếp →"); speak(v.w, "zh");
   });
