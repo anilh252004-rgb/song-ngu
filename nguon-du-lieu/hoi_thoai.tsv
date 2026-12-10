@@ -369,3 +369,73 @@ K	We plan to launch ... in ...	我们计划……推出……	Thông báo kế h
 K	It depends on ...	这要看……	Còn tùy vào… – cách trả lời khi chưa đủ thông tin.
 K	That's tight.	时间很紧。	Gấp quá (về thời gian).
 K	Is there any way to speed it up?	有办法加快吗？	Hỏi cách rút ngắn thời gian.
+
+D	d28	6. Sự cố & khiếu nại	Hậu mãi và bảo hành sản phẩm	Khách hàng báo máy hàn miệng túi bị lỗi trong thời gian bảo hành; hai bên thống nhất đổi linh kiện mới.	Lan – Nhân viên hậu mãi	Mr Hoang – Khách hàng	m
+B	Hello Lan, the sealing machine we bought last March stopped working this morning.	你好阿兰，我们去年三月买的封口机今天早上坏了。	Chào Lan, máy hàn miệng túi chúng tôi mua tháng Ba năm ngoái sáng nay bị hỏng rồi.
+A	I'm sorry to hear that, Mr Hoang. What seems to be the problem?	很抱歉听到这个消息，黄先生。具体是什么问题？	Tôi rất tiếc khi nghe vậy, anh Hoang. Máy bị lỗi cụ thể thế nào ạ?
+B	The motor makes a loud noise, and the heat bar doesn't warm up.	电机声音很大，而且加热条不热了。	Động cơ kêu rất to, còn thanh nhiệt thì không nóng lên.
+A	Let me check your invoice. Good news: the machine is still under warranty.	我查一下您的发票。好消息，这台机器还在保修期内。	Để tôi kiểm tra hóa đơn của anh. Tin tốt là máy vẫn còn trong thời hạn bảo hành.
+B	That's a relief. Can you repair it or replace the broken part?	那我就放心了。你们能维修或者更换坏掉的零件吗？	Nghe vậy tôi yên tâm rồi. Bên chị sửa hay đổi linh kiện hỏng được không?
+A	We'll send a technician tomorrow to replace the heating part for free.	我们明天派技术员过去，免费帮您更换加热零件。	Ngày mai chúng tôi sẽ cử kỹ thuật viên sang thay linh kiện gia nhiệt miễn phí cho anh.
+B	Great. Will the new part also have a warranty?	太好了。新零件也有保修期吗？	Tuyệt quá. Linh kiện mới có được bảo hành không?
+A	Yes, six months. Please send me a short video of the machine today.	有的，保修六个月。请您今天发一段机器的短视频给我。	Có ạ, bảo hành sáu tháng. Nhờ anh gửi tôi một đoạn video ngắn quay máy trong hôm nay nhé.
+K	still under warranty	还在保修期内	Vẫn còn trong thời hạn bảo hành (hết hạn là "out of warranty").
+K	What seems to be the problem?	具体是什么问题？	Hỏi khách mô tả lỗi một cách lịch sự, nhẹ nhàng.
+K	replace the broken part for free	免费更换坏掉的零件	Đổi linh kiện hỏng miễn phí theo chính sách bảo hành.
+K	That's a relief.	那我就放心了。	Thở phào nhẹ nhõm khi nghe tin tốt.
+
+D	d29	5. Vận chuyển & XNK	Kiểm kê kho và xử lý chênh lệch tồn	Kiểm kê cuối tháng phát hiện số tồn thực tế thấp hơn hệ thống; hai bên tìm nguyên nhân và điều chỉnh.	Lan – Nhân viên quản lý tồn kho	Mr Lam – Thủ kho	m
+A	Mr Lam, we just finished the stocktake, and there's a discrepancy on item PB-205.	林先生，我们刚做完盘点，PB-205这个货号有差异。	Anh Lam ơi, mình vừa kiểm kê xong và mã hàng PB-205 bị lệch số liệu.
+B	Really? How big is the difference between the system and the shelf?	真的吗？系统和货架上的数量差多少？	Thật à? Số trên hệ thống và số thực tế trên kệ chênh bao nhiêu?
+A	The system shows four hundred cartons, but we only counted three hundred eighty-five.	系统显示有四百箱，但我们只数出三百八十五箱。	Hệ thống báo 400 thùng, nhưng mình đếm thực tế chỉ có 385 thùng.
+B	Fifteen cartons missing? Let's check the goods issue notes from this week.	少了十五箱？我们查一下这周的出库单吧。	Thiếu 15 thùng à? Để mình kiểm tra lại các phiếu xuất kho tuần này nhé.
+A	Good idea. Look here: fifteen cartons went to Binh Duong yesterday without scanning.	好主意。您看这里：昨天发往平阳的十五箱没有扫码。	Ý hay đấy. Anh xem chỗ này: 15 thùng gửi đi Bình Dương hôm qua chưa quét mã.
+B	Ah, the barcode scanner ran out of battery during the rush hour.	啊，高峰期的时候扫码枪没电了。	À, lúc cao điểm máy quét mã vạch hết pin.
+A	That explains it. Please update the stock record today so the numbers match.	这就说得通了。请您今天更新库存记录，让数据一致。	Thảo nào. Anh cập nhật lại sổ tồn kho hôm nay để số liệu khớp nhau nhé.
+B	Will do. I'll also keep a spare battery at the packing desk.	好的，我也会在打包台放一块备用电池。	Được rồi. Tôi cũng sẽ để sẵn một cục pin dự phòng ở bàn đóng gói.
+K	There's a discrepancy on ...	……有差异。	Báo có sự chênh lệch số liệu giữa sổ sách và thực tế.
+K	stocktake / cycle count	盘点 / 循环盘点	Kiểm kê kho toàn bộ / kiểm kê chu kỳ theo nhóm hàng.
+K	goods issue note	出库单	Phiếu xuất kho (phiếu nhập kho là "goods receipt note", viết tắt GRN).
+K	update the stock record	更新库存记录	Điều chỉnh, cập nhật lại dữ liệu tồn kho trên hệ thống.
+
+D	d30	6. Sự cố & khiếu nại	Báo khách nội địa giao hàng trễ	Xe tải gặp sự cố nên giao hàng trễ cho cửa hàng nội địa; chủ động xin lỗi, báo lịch mới và phương án bù.	Lan – Điều phối logistics	Ms Cao – Quản lý cửa hàng	f
+A	Hello Ms Cao, I'm calling to apologize about today's delivery to Hai Phong.	高经理您好，我打电话是为今天发往海防的货道歉。	Chào chị Cao, tôi gọi để xin lỗi về chuyến hàng giao đi Hải Phòng hôm nay.
+B	Oh no, is our order delayed? We need the goods before the weekend.	哎呀，我们的订单延误了吗？我们周末前需要这批货。	Ôi, đơn hàng của chúng tôi bị trễ à? Chúng tôi cần hàng trước cuối tuần.
+A	I'm very sorry. Our truck had a breakdown on the highway this morning.	非常抱歉。我们的卡车今天早上在高速公路上出故障了。	Tôi rất xin lỗi. Xe tải của chúng tôi bị hỏng trên cao tốc sáng nay.
+B	When can you deliver the order? Our shelves are getting low.	你们什么时候能送到？我们的货架快空了。	Khi nào bên chị giao được? Kệ hàng của chúng tôi sắp cạn rồi.
+A	We moved the cargo to another truck. It will arrive tomorrow at ten a.m.	我们已经把货转到另一辆车上了，明天上午十点送到。	Chúng tôi đã chuyển hàng sang xe khác. Hàng sẽ đến lúc 10 giờ sáng mai.
+B	That's still before our weekend sale, but the delay caused extra work for us.	还在周末促销之前，但延误给我们增加了额外的工作。	Vẫn kịp trước đợt khuyến mãi cuối tuần, nhưng giao trễ làm bên tôi thêm việc.
+A	We understand. To make up for it, we'll waive the delivery fee this time.	我们理解。作为补偿，这次我们免收运费。	Chúng tôi hiểu ạ. Để bù đắp, lần này chúng tôi sẽ miễn phí vận chuyển.
+B	Thank you for letting me know early. Please text me the driver's phone number.	谢谢您提前通知我。请把司机的电话号码发给我。	Cảm ơn chị đã báo sớm. Nhờ chị nhắn cho tôi số điện thoại tài xế nhé.
+K	I'm calling to apologize about ...	我打电话是为……道歉。	Chủ động gọi báo và xin lỗi ngay khi biết đơn bị trễ.
+K	had a breakdown	出故障了	Xe gặp sự cố, hỏng giữa đường.
+K	To make up for it, ...	作为补偿，……	Đưa phương án đền bù để giữ uy tín với khách.
+K	waive the delivery fee	免收运费	Miễn phí giao hàng (waive = miễn bỏ một khoản phí).
+
+D	d31	8. Họp & thuyết trình	Báo cáo ESG: giảm nhựa và phát thải	Báo cáo ngắn trong cuộc họp tháng về tiến độ giảm bao bì nhựa và tối ưu xe tải để cắt giảm khí thải.	Lan – Nhân viên thu mua	Mr Ly – Trưởng phòng	m
+B	Lan, could you share a quick update on our green supply chain goals?	阿兰，你能简单汇报一下我们绿色供应链目标的进展吗？	Lan, em cập nhật nhanh tiến độ các mục tiêu chuỗi cung ứng xanh nhé?
+A	Sure. First, we reduced plastic packaging by twenty percent in the second quarter.	好的。首先，第二季度我们减少了百分之二十的塑料包装。	Vâng. Đầu tiên, quý hai vừa rồi mình đã giảm được 20% bao bì nhựa.
+B	That's a strong start. How did the team achieve that?	开局不错。团队是怎么做到的？	Khởi đầu tốt đấy. Nhóm đã làm cách nào vậy?
+A	We switched from plastic wrap to recycled paper tape on all local cartons.	我们把所有本地纸箱的塑料膜换成了再生纸胶带。	Bọn em chuyển từ màng nhựa sang băng keo giấy tái chế cho toàn bộ thùng nội địa.
+B	Nice. What about transport emissions? Any progress with our trucking routes?	很好。运输排放方面呢？陆运路线有进展吗？	Tốt. Còn phát thải vận tải thì sao? Tuyến xe tải có tiến triển gì không?
+A	Yes. By combining small orders, we raised truck load rates to ninety percent.	有。通过合并小订单，我们把卡车装载率提高到了百分之九十。	Có ạ. Nhờ ghép các đơn nhỏ, mình đã nâng tỷ lệ lấp đầy xe tải lên 90%.
+B	So we ran fewer half-empty trucks and cut both fuel costs and emissions.	这样空跑的卡车少了，既省了油费又减少了排放。	Vậy là xe chạy non tải ít đi, vừa tiết kiệm tiền dầu vừa giảm phát thải.
+A	Exactly. Next quarter, I suggest we ask key suppliers for their carbon reports.	没错。下个季度，我建议请主要供应商提供碳排放报告。	Đúng vậy. Quý sau em đề xuất mình yêu cầu các nhà cung cấp chính gửi báo cáo phát thải carbon.
+K	green supply chain	绿色供应链	Chuỗi cung ứng xanh – một trọng tâm của báo cáo ESG.
+K	switched from ... to ...	把……换成了……	Chuyển đổi từ vật liệu/phương án cũ sang phương án mới.
+K	truck load rate	卡车装载率	Tỷ lệ lấp đầy xe tải; tối ưu để giảm chuyến chạy non tải.
+K	cut both fuel costs and emissions	既省了油费又减少了排放	Vừa tiết kiệm chi phí nhiên liệu vừa giảm khí thải.
+
+D	d32	10. Phỏng vấn xin việc	Phỏng vấn vị trí nhân viên thu mua (Buyer)	Ứng viên mới tốt nghiệp phỏng vấn vị trí Buyer; trả lời trung thực dựa trên đồ án, thực tập và kỹ năng Excel.	Lan – Ứng viên vị trí Buyer	Ms Tran – Trưởng phòng thu mua	f
+B	Welcome, Lan. Since you just graduated, why do you want to become a buyer?	欢迎你，阿兰。你刚毕业，为什么想当采购员？	Chào Lan. Em mới tốt nghiệp, tại sao em muốn làm nhân viên thu mua?
+A	I enjoy comparing options and solving problems. My graduation project was about supplier selection.	我喜欢对比方案和解决问题。我的毕业论文就是关于供应商选择的。	Em thích so sánh phương án và giải quyết vấn đề. Đồ án tốt nghiệp của em làm về chọn nhà cung cấp.
+B	Interesting. Did you get any hands-on practice during your internship?	很有意思。你实习的时候有实际操作经验吗？	Thú vị đấy. Trong kỳ thực tập em có được làm thực tế không?
+A	Yes, I interned in logistics for three months and checked invoices and packing lists.	有的，我在物流部门实习了三个月，负责核对发票和装箱单。	Có ạ, em thực tập mảng logistics ba tháng và kiểm tra hóa đơn, phiếu đóng gói.
+B	Good. A buyer works with data every day. How are your Excel skills?	很好。采购员每天都要处理数据。你的Excel水平怎么样？	Tốt. Nhân viên thu mua làm việc với dữ liệu hằng ngày. Kỹ năng Excel của em thế nào?
+A	I'm comfortable with VLOOKUP, PivotTables, and basic formulas to compare supplier quotes.	我会用VLOOKUP、数据透视表和常用公式来比较供应商报价。	Em dùng thành thạo VLOOKUP, PivotTable và các công thức cơ bản để so sánh báo giá nhà cung cấp.
+B	You don't have full-time purchasing experience yet. How will you catch up quickly?	你还没有全职采购经验，你打算怎么快速上手？	Em chưa có kinh nghiệm thu mua toàn thời gian. Em định bắt nhịp nhanh bằng cách nào?
+A	I learn fast, ask clear questions, and always double-check numbers before sending orders.	我学习很快，会清楚地提问，而且发订单前一定会复核数据。	Em học nhanh, hỏi rõ khi chưa chắc, và luôn kiểm tra kỹ số liệu trước khi gửi đơn hàng.
+K	My graduation project was about ...	我的毕业论文是关于……	Nêu đồ án tốt nghiệp để chứng minh nền tảng chuyên môn khi mới ra trường.
+K	I interned in ... for three months.	我在……实习了三个月。	Trình bày kinh nghiệm thực tập trung thực, gắn với đầu việc cụ thể.
+K	I'm comfortable with ...	我会用 / 熟练使用……	Nói mình dùng tốt một công cụ (Excel, VLOOKUP, PivotTable) một cách tự nhiên.
+K	catch up quickly	快速上手	Bắt nhịp công việc nhanh – câu hay gặp khi phỏng vấn người mới.

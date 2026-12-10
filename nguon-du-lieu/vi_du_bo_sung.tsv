@@ -250,3 +250,55 @@ zh	合资	两家公司成立了一家合资企业。	Hai công ty thành lập m
 zh	索赔	货物损坏，我们向保险公司索赔。	Hàng hư hỏng, chúng tôi đòi bảo hiểm bồi thường.
 zh	装卸	港口正在装卸集装箱。	Cảng đang xếp dỡ container.
 zh	招标	公司下个月招标选物流供应商。	Tháng sau công ty mời thầu chọn nhà cung cấp logistics.
+zh	入库	这批货今天下午入库。	Lô hàng này chiều nay nhập kho.
+zh	出库	明早八点安排这批货出库。	Sáng mai 8 giờ cho lô hàng này xuất kho.
+zh	盘点	我们每个月底盘点仓库。	Cuối mỗi tháng chúng tôi kiểm kê kho.
+zh	货架	请把纸箱放到三号货架。	Vui lòng đặt thùng giấy lên kệ số 3.
+zh	叉车	仓库里有三台电动叉车。	Trong kho có ba chiếc xe nâng điện.
+zh	堆放	重货要堆放在最下面。	Hàng nặng phải xếp chồng ở dưới cùng.
+zh	先进先出	食品仓库必须先进先出。	Kho thực phẩm bắt buộc phải nhập trước xuất trước.
+zh	标签	每个箱子都要贴标签。	Mỗi thùng hàng đều phải dán nhãn mác.
+zh	条形码	请扫一下箱子上的条形码。	Vui lòng quét mã vạch trên thùng hàng.
+zh	损耗	运输中货物有一点损耗。	Hàng hóa có một chút hao hụt khi vận chuyển.
+zh	保质期	收货前要先看保质期。	Trước khi nhận hàng phải xem hạn sử dụng trước.
+zh	收货	平阳仓库下午三点收货。	Kho Bình Dương nhận hàng lúc 3 giờ chiều.
+zh	拣货	仓库员工正在按订单拣货。	Nhân viên kho đang soạn hàng theo đơn.
+zh	封条	装完柜以后要锁上封条。	Đóng container xong phải khóa chì niêm phong.
+zh	净重	每箱货的净重是十公斤。	Trọng lượng tịnh của mỗi thùng là 10 kg.
+zh	体积	请告诉我这批货的体积。	Vui lòng cho tôi biết thể tích lô hàng này.
+zh	纸箱	海运要用加厚的纸箱。	Vận tải biển cần dùng thùng giấy dày hơn.
+zh	库位	系统里可以看到每个库位。	Trong hệ thống có thể xem từng vị trí lưu kho.
+zh	补货	库存不多了，要马上补货。	Tồn kho không còn nhiều, phải bổ sung hàng ngay.
+zh	验收	货到厂后质量部会验收。	Hàng về nhà máy, bộ phận chất lượng sẽ nghiệm thu.
+zh	破损	有两个纸箱的外包装破损了。	Có hai thùng giấy bị rách hỏng bao bì ngoài.
+zh	仓储	我们需要专业的仓储服务。	Chúng tôi cần dịch vụ lưu kho chuyên nghiệp.
+zh	配送	这批货明天配送到门店。	Lô hàng này ngày mai giao đến cửa hàng.
+zh	码头	集装箱已经送到海防码头。	Container đã được đưa đến bến cảng Hải Phòng.
+zh	安全库存	这款原料要保持安全库存。	Nguyên liệu này cần duy trì tồn kho an toàn.
+zh	仓租	货物放太久会产生仓租。	Để hàng quá lâu sẽ phát sinh phí lưu kho.
+zh	报关单	请把报关单发给财务部。	Vui lòng gửi tờ khai hải quan cho phòng tài chính.
+zh	收据	付完款请给我开一张收据。	Thanh toán xong vui lòng xuất cho tôi một biên lai.
+zh	签字	经理还没在合同上签字。	Giám đốc vẫn chưa ký tên lên hợp đồng.
+zh	盖章	这份文件需要公司盖章。	Tài liệu này cần công ty đóng dấu.
+zh	尾款	验收合格后我们付尾款。	Nghiệm thu đạt yêu cầu chúng tôi sẽ trả đợt cuối.
+zh	汇款	我们今天上午已经汇款了。	Sáng nay chúng tôi đã chuyển khoản rồi.
+zh	单价	如果买一千个，单价多少？	Nếu mua 1.000 cái thì đơn giá bao nhiêu?
+zh	总价	这个订单的总价是五万美元。	Tổng giá trị của đơn hàng này là 50.000 USD.
+zh	单据	请仔细核对全套出口单据。	Vui lòng kiểm tra kỹ trọn bộ chứng từ xuất khẩu.
+zh	形式发票	请发形式发票，我们付定金。	Vui lòng gửi hóa đơn chiếu lệ để chúng tôi đặt cọc.
+zh	商业发票	商业发票的金额要写准确。	Số tiền trên hóa đơn thương mại phải ghi chính xác.
+zh	采购单	我已把采购单发到您邮箱。	Tôi đã gửi đơn đặt mua hàng qua email cho anh/chị.
+zh	请购单	生产部提交了一份请购单。	Bộ phận sản xuất đã gửi một phiếu đề nghị mua hàng.
+zh	入库单	财务要核对入库单和发票。	Kế toán cần đối chiếu phiếu nhập kho và hóa đơn.
+zh	送货单	司机送货时要带送货单。	Tài xế khi giao hàng phải mang theo phiếu giao hàng.
+zh	质检报告	发货前请提供质检报告。	Trước khi gửi hàng vui lòng cung cấp báo cáo QC.
+zh	保单	请把海运保单一起寄过来。	Vui lòng gửi kèm đơn bảo hiểm đường biển sang.
+zh	正本	银行要求提交提单正本。	Ngân hàng yêu cầu nộp vận đơn bản gốc.
+zh	副本	请先发提单副本给我核对。	Vui lòng gửi bản sao vận đơn trước để tôi kiểm tra.
+zh	附件	最新报价单在邮件附件里。	Bảng báo giá mới nhất nằm trong file đính kèm email.
+zh	条款	签约前要仔细看付款条款。	Trước khi ký cần xem kỹ điều khoản thanh toán.
+zh	账期	新供应商给我们三十天账期。	Nhà cung cấp mới cho chúng tôi công nợ 30 ngày.
+zh	结算	这个订单我们用美元结算。	Đơn hàng này chúng tôi thanh toán bằng USD.
+zh	对账	每月五号财务和供应商对账。	Ngày 5 hằng tháng kế toán đối chiếu công nợ với NCC.
+zh	税率	有原产地证，税率会更低。	Có C/O thì thuế suất sẽ thấp hơn.
+zh	有效期	这份报价的有效期是十五天。	Báo giá này có hiệu lực trong 15 ngày.

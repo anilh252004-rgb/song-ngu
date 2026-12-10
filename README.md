@@ -8,9 +8,9 @@ Edge có sẵn giọng đọc tiếng Trung tự nhiên (Xiaoxiao), nên ưu ti�
 ## Tính năng
 | Trang | Học gì |
 |---|---|
-| Thẻ từ | 347 từ tiếng Anh (thêm bộ XNK – Vận tải & chứng từ, Đàm phán & bán hàng, Kinh doanh & thị trường) (IPA, cấp CEFR) + 366 từ tiếng Trung HSK 1–2 và thu mua/logistics (pinyin, **Hán Việt**). Lặp lại ngắt quãng (SM-2), 4 kiểu: Từ→Nghĩa, Nghĩa→Từ, Nghe→Nghĩa, Hán Việt→Chữ Hán. Mặt sau thẻ có **chiết tự Hán Việt** (飞机 = phi "bay" + cơ "máy") và cảnh báo bẫy Hán Việt |
+| Thẻ từ | 347 từ tiếng Anh (thêm bộ XNK – Vận tải & chứng từ, Đàm phán & bán hàng, Kinh doanh & thị trường) (IPA, cấp CEFR) + 418 từ tiếng Trung HSK 1–2 và thu mua/logistics (pinyin, **Hán Việt**). Lặp lại ngắt quãng (SM-2), 4 kiểu: Từ→Nghĩa, Nghĩa→Từ, Nghe→Nghĩa, Hán Việt→Chữ Hán. Mặt sau thẻ có **chiết tự Hán Việt** (飞机 = phi "bay" + cơ "máy") và cảnh báo bẫy Hán Việt |
 | Đọc song ngữ | 1.273 câu Anh–Trung–Việt (Tatoeba), chia HSK1 / HSK2 / Nâng cao, bấm từ để tra |
-| Hội thoại & Shadowing | 27 hội thoại công việc (đánh giá nhà máy, mời thầu, Incoterms, phá bế tắc, giám sát xếp hàng, bồi thường bảo hiểm, mô tả biểu đồ, kênh phân phối, ra mắt sản phẩm, gặp NCC, hỏi giá, đàm phán, đặt hàng, booking tàu, chứng từ, hải quan, khiếu nại, thanh toán, báo cáo KPI, thuyết trình) Anh + Trung, mỗi vai một giọng. 3 chế độ: Nghe & hiểu, Shadowing (khoảng lặng tự động, lặp, che chữ), Nhập vai có chấm điểm. Kèm mẫu câu then chốt |
+| Hội thoại & Shadowing | 32 hội thoại công việc (hậu mãi, kiểm kê kho, giao trễ, ESG, phỏng vấn Buyer, đánh giá nhà máy, mời thầu, Incoterms, phá bế tắc, giám sát xếp hàng, bồi thường bảo hiểm, mô tả biểu đồ, kênh phân phối, ra mắt sản phẩm, gặp NCC, hỏi giá, đàm phán, đặt hàng, booking tàu, chứng từ, hải quan, khiếu nại, thanh toán, báo cáo KPI, thuyết trình) Anh + Trung, mỗi vai một giọng. 3 chế độ: Nghe & hiểu, Shadowing (khoảng lặng tự động, lặp, che chữ), Nhập vai có chấm điểm. Kèm mẫu câu then chốt |
 | Bài tập | Đoán nghĩa qua Hán Việt, ghép câu, dịch Việt→Anh/Trung, hiểu câu, điền từ theo chủ đề, **ghép thuật ngữ – nghĩa**, **luyện đề dạng HSK 2** (đề tự sinh) |
 | Học qua hình ảnh | 113 từ có hình, học cùng lúc Anh + Trung: xem thẻ, nhìn hình chọn từ, nghe chọn hình, gõ từ |
 | Luyện nghe | Chép chính tả tiếng Anh, nghe hiểu tiếng Trung, sắp xếp câu Anh/Trung |

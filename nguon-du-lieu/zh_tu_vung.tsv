@@ -366,3 +366,55 @@
 索赔	suǒpéi	sách bồi	đòi bồi thường (claim)	Logistics
 装卸	zhuāngxiè	trang tá	xếp dỡ hàng (loading and unloading)	Logistics
 招标	zhāobiāo	chiêu tiêu	mời thầu (invite tenders)	Thu mua
+入库	rùkù	nhập khố	nhập kho (put-away, inbound)	Logistics
+出库	chūkù	xuất khố	xuất kho (outbound, stock issue)	Logistics
+盘点	pándiǎn	bàn điểm	kiểm kê kho (stocktaking)	Logistics
+货架	huòjià	hóa giá	kệ hàng, giá đỡ hàng (warehouse rack)	Logistics
+叉车	chāchē	xoa xa	xe nâng (forklift)	Logistics
+堆放	duīfàng	đôi phóng	xếp chồng, chất hàng (stack)	Logistics
+先进先出	xiānjìnxiānchū	tiên tiến tiên xuất	nhập trước xuất trước (FIFO)	Logistics
+标签	biāoqiān	tiêu thiêm	nhãn mác, tem nhãn (label)	Logistics
+条形码	tiáoxíngmǎ	điều hình mã	mã vạch (barcode)	Logistics
+损耗	sǔnhào	tổn hao	hao hụt, tổn thất (shrinkage, loss)	Logistics
+保质期	bǎozhìqī	bảo chất kỳ	hạn sử dụng (shelf life)	Logistics
+收货	shōuhuò	thu hóa	nhận hàng (receiving goods)	Logistics
+拣货	jiǎnhuò	giản hóa	soạn hàng, lấy hàng theo đơn (order picking)	Logistics
+封条	fēngtiáo	phong điều	niêm phong, chì niêm phong (seal)	Logistics
+净重	jìngzhòng	tịnh trọng	trọng lượng tịnh (net weight)	Logistics
+体积	tǐjī	thể tích	thể tích, số khối (volume, CBM)	Logistics
+纸箱	zhǐxiāng	chỉ tương	thùng giấy, thùng carton (carton box)	Logistics
+库位	kùwèi	khố vị	vị trí lưu kho (storage location)	Logistics
+补货	bǔhuò	bổ hóa	bổ sung hàng (replenishment)	Logistics
+验收	yànshōu	nghiệm thu	nghiệm thu, kiểm nhận hàng (acceptance)	Logistics
+破损	pòsǔn	phá tổn	hư hỏng, rách vỡ (damaged)	Logistics
+仓储	cāngchǔ	thương trữ	lưu kho, kho bãi (warehousing)	Logistics
+配送	pèisòng	phối tống	phân phối, giao hàng (distribution)	Logistics
+码头	mǎtóu	mã đầu	bến cảng, cầu cảng (wharf, terminal)	Logistics
+安全库存	ānquánkùcún	an toàn khố tồn	tồn kho an toàn (safety stock)	Logistics
+仓租	cāngzū	thương tô	phí lưu kho (storage fee)	Logistics
+报关单	bàoguāndān	báo quan đơn	tờ khai hải quan (customs declaration)	Thu mua
+收据	shōujù	thu cứ	biên lai, phiếu thu (receipt)	Thu mua
+签字	qiānzì	thiêm tự	ký tên (sign)	Thu mua
+盖章	gàizhāng	cái chương	đóng dấu (stamp, seal)	Thu mua
+尾款	wěikuǎn	vĩ khoản	khoản thanh toán cuối (final payment)	Thu mua
+汇款	huìkuǎn	hối khoản	chuyển khoản (remittance)	Thu mua
+单价	dānjià	đơn giá	đơn giá (unit price)	Thu mua
+总价	zǒngjià	tổng giá	tổng giá trị (total price)	Thu mua
+单据	dānjù	đơn cứ	chứng từ (documents)	Thu mua
+形式发票	xíngshìfāpiào	hình thức phát phiếu	hóa đơn chiếu lệ (proforma invoice, PI)	Thu mua
+商业发票	shāngyèfāpiào	thương nghiệp phát phiếu	hóa đơn thương mại (commercial invoice, CI)	Thu mua
+采购单	cǎigòudān	thái cấu đơn	đơn đặt mua hàng (purchase order, PO)	Thu mua
+请购单	qǐnggòudān	thỉnh cấu đơn	phiếu đề nghị mua hàng (purchase requisition, PR)	Thu mua
+入库单	rùkùdān	nhập khố đơn	phiếu nhập kho (goods receipt note, GRN)	Thu mua
+送货单	sònghuòdān	tống hóa đơn	phiếu giao hàng (delivery note)	Thu mua
+质检报告	zhìjiǎnbàogào	chất kiểm báo cáo	báo cáo kiểm tra chất lượng (QC report)	Thu mua
+保单	bǎodān	bảo đơn	đơn bảo hiểm (insurance policy)	Thu mua
+正本	zhèngběn	chính bản	bản gốc (original)	Thu mua
+副本	fùběn	phó bản	bản sao (copy)	Thu mua
+附件	fùjiàn	phụ kiện	tài liệu đính kèm, phụ lục (attachment)	Thu mua
+条款	tiáokuǎn	điều khoản	điều khoản (clause, terms)	Thu mua
+账期	zhàngqī	trướng kỳ	thời hạn thanh toán công nợ (payment term)	Thu mua
+结算	jiésuàn	kết toán	thanh toán, quyết toán (settlement)	Thu mua
+对账	duìzhàng	đối trướng	đối chiếu công nợ (reconciliation)	Thu mua
+税率	shuìlǜ	thuế suất	thuế suất (tax rate)	Thu mua
+有效期	yǒuxiàoqī	hữu hiệu kỳ	thời hạn hiệu lực (validity period)	Thu mua
