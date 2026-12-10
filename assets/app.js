@@ -821,11 +821,10 @@ function exHanViet() {
   const others = shuffle(pool.filter(x => x !== v && x.vi !== v.vi && (x.deck === v.deck || Math.random() < .3))).slice(0, 3);
   const opts = shuffle([v, ...others]);
   const box = $("#ex");
-  box.innerHTML = `<p class="muted small" style="margin:0 0 10px;text-align:center">Nhìn nghĩa từng chữ Hán Việt, đoán nghĩa cả từ</p>
+  box.innerHTML = `<p class="muted small" style="margin:0 0 10px;text-align:center">Nhìn chữ Hán và pinyin, đoán nghĩa cả từ</p>
     <div style="text-align:center"><div class="zh tone-on" style="font-size:52px;line-height:1.2">${wordPyHTML(v.w, v.py)}</div>
     <div class="tone-on" style="font-size:18px">${pyHTML(v.py)} <button class="icon-btn sm" data-say="${esc(v.w)}" data-lang="zh">🔊</button></div></div>
     ${charTilesHTML(v.w, v.py, "justify-content:center;margin:14px 0")}
-    <div class="hv-formula" style="text-align:center">${hvParts(v.w, v.hv).map(p => `<b>${esc(p.am)}</b>`).join(" + ")} → <b>?</b></div>
     <div class="choices">${opts.map((o, i) => `<button class="choice" data-i="${i}"><kbd>${i + 1}</kbd> ${esc(o.vi)}</button>`).join("")}</div>
     <div id="fb"></div>`;
   mcq(box, opts, o => o === v, ok => {
