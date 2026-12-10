@@ -773,7 +773,9 @@ function paintWrite() {
 }
 
 /* ================= Bài tập ================= */
-const PR = { tab: "hv", lang: "zh", lv: 1 };
+const PR = { tab: "hv", lang: "zh", lv: 1, deck: "" };
+const vocabOf = lang => lang === "zh" ? D.zhVocab : D.enVocab;
+const deckList = lang => [...new Set(vocabOf(lang).map(v => v.deck))];
 const SENTS = [...D.reading, ...D.phrases.map(p => ({ ...p, lv: 2, n: zhText(p.zh).length }))];
 function sentPool() {
   const ok = s => PR.lang === "zh"
@@ -785,17 +787,19 @@ const zhPieces = s => s.zh.filter(t => t[1]).map(t => t[0]);
 const enPieces = s => s.en.replace(/[.!?。]+$/, "").split(/\s+/);
 const nextBtn = (fn, label = "Câu tiếp →") => { const b = $("#nx"); if (b) { b.textContent = label; b.disabled = false; b.onclick = fn; } };
 ROUTES.practice = () => {
-  const tabs = [["hv", "🧠 Đoán nghĩa qua Hán Việt"], ["build", "🧩 Ghép câu"], ["trans", "✍️ Dịch Việt →"], ["read", "📖 Hiểu câu"], ["cloze", "🔤 Điền từ"], ["hsk", "🏆 Luyện đề HSK 2"]];
-  const needLang = ["build", "trans", "read", "cloze"].includes(PR.tab), needLv = ["build", "trans", "read"].includes(PR.tab);
+  const tabs = [["hv", "🧠 Đoán nghĩa qua Hán Việt"], ["build", "🧩 Ghép câu"], ["trans", "✍️ Dịch Việt →"], ["read", "📖 Hiểu câu"], ["cloze", "🔤 Điền từ"], ["match", "🔗 Ghép thuật ngữ"], ["hsk", "🏆 Luyện đề HSK 2"]];
+  const needLang = ["build", "trans", "read", "cloze", "match"].includes(PR.tab), needLv = ["build", "trans", "read"].includes(PR.tab), needDeck = ["cloze", "match"].includes(PR.tab);
+  if (PR.deck && !deckList(PR.lang).includes(PR.deck)) PR.deck = "";
   view.innerHTML = `<div class="page-head"><div><h1>Bài tập</h1><p>Luyện chủ động: đoán nghĩa từ âm Hán Việt, ghép câu, dịch, điền từ và làm đề theo dạng HSK 2.</p></div></div>
     <div class="toolbar tabs-scroll"><div class="seg" id="pt">${tabs.map(([k, t]) => `<button data-k="${k}" class="${PR.tab === k ? "on" : ""}">${t}</button>`).join("")}</div></div>
     ${needLang || needLv ? `<div class="toolbar">${needLang ? `<div class="seg" id="pl">${[["zh", "中 Tiếng Trung"], ["en", "EN Tiếng Anh"]].map(([k, t]) => `<button data-k="${k}" class="${PR.lang === k ? "on" : ""}">${t}</button>`).join("")}</div>` : ""}
-      <span class="spacer"></span>${needLv ? `<div class="seg" id="pv">${[[1, "Dễ"], [2, "Vừa"], [0, "Khó"]].map(([k, t]) => `<button data-k="${k}" class="${PR.lv === k ? "on" : ""}">${t}</button>`).join("")}</div>` : ""}</div>` : ""}
+      ${needDeck ? `<select id="pd" class="deck-sel"><option value="">Tất cả chủ đề</option>${deckList(PR.lang).map(d => `<option ${PR.deck === d ? "selected" : ""}>${esc(d)}</option>`).join("")}</select>` : ""}<span class="spacer"></span>${needLv ? `<div class="seg" id="pv">${[[1, "Dễ"], [2, "Vừa"], [0, "Khó"]].map(([k, t]) => `<button data-k="${k}" class="${PR.lv === k ? "on" : ""}">${t}</button>`).join("")}</div>` : ""}</div>` : ""}
     <div class="prac"><div class="card" id="ex"></div></div>`;
   $$("#pt button").forEach(b => b.onclick = () => { PR.tab = b.dataset.k; ROUTES.practice(); });
   $$("#pl button").forEach(b => b.onclick = () => { PR.lang = b.dataset.k; ROUTES.practice(); });
   $$("#pv button").forEach(b => b.onclick = () => { PR.lv = +b.dataset.k; ROUTES.practice(); });
-  ({ hv: exHanViet, build: () => exTiles(false), trans: () => PR.lang === "en" ? exTransEn() : exTiles(true), read: exRead, cloze: exCloze, hsk: hskHome })[PR.tab]();
+  if ($("#pd")) $("#pd").onchange = e => { PR.deck = e.target.value; ROUTES.practice(); };
+  ({ hv: exHanViet, build: () => exTiles(false), trans: () => PR.lang === "en" ? exTransEn() : exTiles(true), read: exRead, cloze: exCloze, match: exMatch, hsk: hskHome })[PR.tab]();
 };
 function mcq(box, opts, isRight, onDone, keyBase = 1) {
   let answered = false;
@@ -920,7 +924,40 @@ function clozeQuestion(box, lang, decks, again, header) {
     speak(full, lang); if (again) nextBtn(again); res(ok);
   }));
 }
-function exCloze() { clozeQuestion($("#ex"), PR.lang, null, exCloze); }
+function exCloze() {
+  const decks = PR.deck && clozeItems(PR.lang, [PR.deck]).length ? [PR.deck] : null;
+  if (PR.deck && !decks) toast("Chủ đề này chưa có câu ví dụ để điền – đang dùng tất cả chủ đề");
+  clozeQuestion($("#ex"), PR.lang, decks, exCloze);
+}
+function exMatch() {
+  const zh = PR.lang === "zh", pool = vocabOf(PR.lang).filter(v => !PR.deck || v.deck === PR.deck);
+  const seenVi = new Set(), pairs = [];
+  for (const v of shuffle([...pool])) { if (!seenVi.has(v.vi)) { seenVi.add(v.vi); pairs.push(v); } if (pairs.length === 6) break; }
+  const right = shuffle([...pairs]); let sel = null, done = 0, errors = 0;
+  const box = $("#ex");
+  box.innerHTML = `<p class="muted small" style="margin:0 0 10px;text-align:center">Bấm một thuật ngữ bên trái, rồi bấm nghĩa đúng bên phải${PR.deck ? ` · <b>${esc(PR.deck)}</b>` : ""}</p>
+    <div class="match"><div class="match-col">${pairs.map((v, i) => `<button class="m-item" data-l="${i}">${zh ? `<span class="zh" style="font-size:22px">${esc(v.w)}</span> <span class="small muted">${esc(v.py)}</span>` : `<b>${esc(v.w)}</b>`}</button>`).join("")}</div>
+    <div class="match-col">${right.map(v => `<button class="m-item" data-r="${pairs.indexOf(v)}">${esc(v.vi)}</button>`).join("")}</div></div>
+    <div id="fb"></div>`;
+  $$("[data-l]", box).forEach(b => b.onclick = () => {
+    if (b.classList.contains("done")) return;
+    $$("[data-l]", box).forEach(x => x.classList.remove("sel")); b.classList.add("sel"); sel = +b.dataset.l; speak(pairs[sel].w, PR.lang);
+  });
+  $$("[data-r]", box).forEach(b => b.onclick = () => {
+    if (sel == null || b.classList.contains("done")) return;
+    const L = $(`[data-l="${sel}"]`, box);
+    if (+b.dataset.r === sel) {
+      L.classList.remove("sel"); L.classList.add("done"); b.classList.add("done"); done++; logPractice(true); sel = null;
+      if (done === pairs.length) {
+        $("#fb").innerHTML = `<div class="feedback ${errors ? "no" : "ok"}">${errors ? `Xong! Sai ${errors} lần – làm thêm vòng nữa nhé.` : "Hoàn hảo, không sai lần nào! 🎉"}</div>
+          <div class="hv-note" style="margin-top:8px">${pairs.map(v => `<div><b>${esc(v.w)}</b>${zh ? ` (${esc(v.py)})` : v.ipa ? ` <span class="muted">/${esc(v.ipa)}/</span>` : ""} – ${esc(v.vi)}</div>`).join("")}</div>
+          <div class="row" style="margin-top:10px"><span class="spacer"></span><button class="btn primary" id="nx">Vòng mới →</button></div>`;
+        nextBtn(exMatch, "Vòng mới →");
+      }
+    } else { errors++; logPractice(false); b.classList.add("wrong"); setTimeout(() => b.classList.remove("wrong"), 500); }
+  });
+  keyHandler = e => { if (e.key === "Enter") $("#nx")?.click(); };
+}
 
 /* ---------- Luyện đề HSK 2 (đề tự sinh theo dạng bài thi) ---------- */
 const HSK_PARTS = [

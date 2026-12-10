@@ -387,3 +387,14 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: 14.5px; }
 .dlg-promo { display: block; margin-top: 16px; color: inherit; text-decoration: none; background: var(--accent-soft); }
 @media (max-width: 1000px) { .dlg-layout { grid-template-columns: 1fr; } .dlg-keys { position: static; } .method .steps { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) { .bubble { max-width: 100%; } .method .steps { grid-template-columns: 1fr; } .dlg-bar { margin: 14px -14px 0; padding: 10px 14px; } }
+
+/* ---------- Ghép thuật ngữ ---------- */
+.deck-sel { padding: 8px 12px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; font-size: 14px; }
+.match { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.match-col { display: flex; flex-direction: column; gap: 8px; }
+.m-item { text-align: left; padding: 11px 14px; border-radius: 12px; border: 1.5px solid var(--border); background: var(--surface); color: inherit; font: inherit; font-size: 15px; cursor: pointer; transition: .15s; min-height: 52px; }
+.m-item:hover { border-color: var(--accent); }
+.m-item.sel { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.m-item.done { border-color: var(--ok); background: var(--vi-soft); opacity: .55; cursor: default; }
+.m-item.wrong { border-color: var(--bad); background: var(--zh-soft); animation: shake .3s; }
+@keyframes shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
